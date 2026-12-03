@@ -1,0 +1,6 @@
+﻿.venv/
+__pycache__/
+hasil_slr/cache/
+hasil_referensi/cache/
+pdf_*/
+*.pdf

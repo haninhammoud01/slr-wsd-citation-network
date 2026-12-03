@@ -1,0 +1,543 @@
+﻿paper_id,title,year,jumlah_referensi,sumber
+10.1016/j.artint.2016.07.005,NASARI: Integrating explicit knowledge and corpus statistics for a multilingual representation of concepts and entities,2016,142,OpenAlex
+10.1109/iraniancee.2016.7585527,A graph-based approach to word sense disambiguation. An unsupervised method based on semantic relatedness,2016,18,OpenAlex
+10.1109/icoict.2016.7571884,Adapted weighted graph for Word Sense Disambiguation,2016,18,OpenAlex
+10.1016/j.eswa.2016.03.048,A semantic framework for textual data enrichment,2016,53,OpenAlex
+10.1145/2979779.2979860,Hindi word sense disambiguation using lesk approach on bigram and trigram words,2016,12,OpenAlex
+10.1145/2979779.2979868,Automatic email response system in E-learning,2016,15,OpenAlex
+10.1080/09540091.2016.1141874,Word sense disambiguation in evolutionary manner,2016,14,OpenAlex
+10.1109/inventive.2016.7824889,Word sense disambiguation using PolyWordNet,2016,20,OpenAlex
+10.1109/inventive.2016.7824879,PolyWordNet: A lexical database,2016,20,OpenAlex
+10.1007/s00779-016-0921-0,Joint semantic similarity assessment with raw corpus and structured ontology for semantic-oriented service discovery,2016,39,OpenAlex
+10.1109/it4od.2016.7479309,Biomedical Word Sense Disambiguation context-based: Improvement of SenseRelate method,2016,25,OpenAlex
+10.1613/jair.4968,Automatic wordnet development for low-resource languages using cross-lingual WSD,2016,40,OpenAlex
+10.1002/asi.23485,A knowledge-based approach to Information Extraction for semantic interoperability in the archaeology domain,2016,37,OpenAlex
+10.1109/nuicone.2015.7449621,Hierarchical clustering technique for word sense disambiguation using Hindi WordNet,2016,12,OpenAlex
+10.1613/jair.4917,Semi-supervised learning with induced word senses for state of the art word sense disambiguation,2016,90,OpenAlex
+10.1016/j.knosys.2015.12.014,A new approach of attribute partial order structure diagram for word sense disambiguation of English prepositions,2016,25,OpenAlex
+10.1109/coconet.2015.7411269,Malayalam Word Sense Disambiguation using Yamcha,2016,17,OpenAlex
+10.1109/icdmw.2015.170,Lexical Resource for Medical Events: A Polarity Based Approach,2016,28,OpenAlex
+10.1007/978-3-319-23204-1_18,Machine learning techniques for Myanmar word-sense disambiguation,2016,5,OpenAlex
+,PlWordNet in word sense disambiguation,2016,0,tidak ditemukan
+10.1007/978-3-319-32207-0_9,About sense disambiguation of image tags in large annotated image collections,2016,11,OpenAlex
+10.1007/978-3-319-45243-2_12,WSD-TIC: Word sense disambiguation using taxonomic information content,2016,14,OpenAlex
+10.1007/978-3-319-44748-313,Using context information for knowledge-based word sense disambiguation,2016,0,tidak ditemukan
+10.1166/jctn.2016.5649,Using exponential kernel for semi-supervised word sense disambiguation,2016,0,tidak ditemukan
+10.1007/978-3-319-34111-8_21,A novel genetic algorithm for the word sense disambiguation problem,2016,18,OpenAlex
+,A comparison of named-entity Disambiguation and word sense disambiguation,2016,0,tidak ditemukan
+,Detecting most frequent sense using word embeddings and BabelNet,2016,0,tidak ditemukan
+10.1007/978-3-319-45889-2_4,Design and use of a semantic similarity measure for interoperability among agents,2016,43,OpenAlex
+,Using distributed representations to disambiguate biomedical and clinical concepts,2016,0,tidak ditemukan
+,The role of the WordNet relations in the knowledge-basedword sense disambiguation task,2016,0,tidak ditemukan
+10.1007/978-3-319-32207-0_10,Knowledge graph extension for word sense annotation,2016,10,OpenAlex
+10.13053/cys-20-4-2506,"Semantic textual similarity methods, tools, and applications: A survey",2016,34,OpenAlex
+10.1007/978-3-319-44748-3_14,Towards translation of tags in large annotated image collections,2016,9,OpenAlex
+,Synset ranking of Hindi WordNet,2016,0,tidak ditemukan
+,Wikipedia titles as noun tag predictors,2016,0,tidak ditemukan
+,Automatic enrichment of WordNet with common-sense knowledge,2016,0,tidak ditemukan
+,A large-scale multilingual disambiguation of glosses,2016,0,tidak ditemukan
+10.5626/jcse.2016.10.4.128,Company name discrimination in tweets using topic signatures extracted from news corpus,2016,4,OpenAlex
+10.1093/bioinformatics/btw529,Corpus domain effects on distributional semantic modeling of medical terms,2016,29,OpenAlex
+,"WME: Sense, Polarity and Affinity based Concept Resource for Medical Events",2016,0,tidak ditemukan
+10.13053/cys-20-3-2466,Using a Heterogeneous Linguistic Network for Word Sense Induction and Disambiguation,2016,23,OpenAlex
+10.1016/j.procs.2016.08.126,Towards Behavioral Web Service Discovery Approach: State of the Art,2016,20,OpenAlex
+10.1515/jib-2017-0051,Supervised Learning and Knowledge-Based Approaches Applied to Biomedical Word Sense Disambiguation,2017,25,OpenAlex
+10.1109/icacci.2017.8125913,Word sense disambiguation of polysemy words in Kannada language,2017,3,OpenAlex
+10.1109/kse.2017.8119465,WIKTDV: Data extraction and vector representation resource for Wiktionary senses,2017,13,OpenAlex
+10.1109/iemcon.2017.8117155,A knowledge-based word sense disambiguation algorithm utilizing syntactic dependency relation,2017,21,OpenAlex
+10.1109/icecct.2017.8117900,Word sense disambiguation in Bengali: A knowledge based approach using Bengali WordNet,2017,13,OpenAlex
+10.1109/sibircon.2017.8109857,Mnogoznal: An unsupervised system for word sense disambiguation,2017,17,OpenAlex
+10.1109/taffc.2017.2734085,Coarse-Grained +/-Effect Word Sense Disambiguation for Implicit Sentiment Analysis,2017,53,OpenAlex
+10.1016/j.knosys.2017.06.013,Spreading semantic information by Word Sense Disambiguation,2017,79,OpenAlex
+10.1016/j.engappai.2017.05.010,Sprinkled semantic diffusion kernel for word sense disambiguation,2017,46,OpenAlex
+,Exploring classical and linguistically enriched knowledge-based methods for sense disambiguation of verbs in Brazilian Portuguese news texts,2017,0,tidak ditemukan
+,Word sense disambiguation for tamil language using part-of-speech and clustering technique,2017,0,tidak ditemukan
+10.1109/icrito.2017.8342465,A Naïve Bayes Approach for working on Gurmukhi Word Sense Disambiguation,2017,21,OpenAlex
+10.1109/ialp.2017.8300609,Co-occurrence semantic knowledge base construction for abbreviation disambiguation,2017,6,OpenAlex
+10.1109/iintec.2017.8325940,Concatenate text embeddings for text classification,2017,9,OpenAlex
+10.1109/bibe.2017.00-61,Knowledge-based biomedical word sense disambiguation with neural concept embeddings,2017,44,OpenAlex
+,Semi-supervised word sense disambiguation using von neumann kernel,2017,0,tidak ditemukan
+10.1162/coli_a_00274,A game-theoretic approach to word sense disambiguation,2017,103,OpenAlex
+10.1145/3018896.3056785,Combined WSD algorithms with LSA to identify semantic similarity in unstructured textual data,2017,15,OpenAlex
+,Distributional lesk: Effective knowledge-based word sense disambiguation,2017,0,tidak ditemukan
+10.11591/ijeecs.v5.i1.pp196-205,Ontology matching using babelnet dictionary and word sense disambiguation algorithms,2017,12,OpenAlex
+,Are annotators' word-sense-disambiguation decisions affected by textual entailment between lexicon glosses?,2017,0,tidak ditemukan
+10.18653/v1/w17-2334,Evaluating Feature Extraction Methods for Knowledge-based Biomedical Word Sense Disambiguation,2017,25,OpenAlex
+10.18653/v1/d17-2016,"Unsupervised, knowledge-free, and interpretable word sense disambiguation",2017,18,OpenAlex
+,Incorporating Knowledge Base in Unsupervised Approach of Word Sense Disambiguation of Malay Documents,2017,0,tidak ditemukan
+,Supervised word sense disambiguation for venetan: A proof-of-concept experiment,2017,0,tidak ditemukan
+10.1007/978-3-319-60816-7_33,Biomedical word sense disambiguation with word embeddings,2017,14,OpenAlex
+,Sense embeddings in knowledge-based word sense disambiguation,2017,0,tidak ditemukan
+10.1007/978-981-10-2471-9_64,Graph based word sense disambiguation,2017,8,OpenAlex
+10.26615/978-954-452-049-6_001,Parameter transfer across domains for word sense disambiguation,2017,27,OpenAlex
+,Textual analysis by using knowledge-based word sense disambiguation approach,2017,0,tidak ditemukan
+10.18653/v1/e17-1010,Word sense disambiguation: A unified evaluation framework & empirical comparison,2017,50,OpenAlex
+10.18653/v1/d17-1120,Neural sequence learning models for word sense disambiguation,2017,71,OpenAlex
+10.1016/j.procs.2017.08.169,MeSH-based disambiguation method using an intrinsic information content measure of semantic similarity,2017,31,OpenAlex
+10.18653/v1/s17-2076,BuzzSaw at SemEval-2017 Task 7: Global vs. Local Context for Interpreting and Locating Homographic English Puns with Sense Embeddings,2017,9,OpenAlex
+10.18653/v1/e17-1082,Metaheuristic approaches to lexical substitution and simplification,2017,36,OpenAlex
+,Semantic similarity based web document classification using support vector machine,2017,0,tidak ditemukan
+10.1007/978-3-319-59888-8_31,Scalable disambiguation system capturing individualities of mentions,2017,25,OpenAlex
+10.1007/978-3-319-69805-2_21,Designing a learner’s dictionary with phraseological disambiguators,2017,24,OpenAlex
+10.1007/978-3-319-62075-6_25,Part-of-math tagging and applications,2017,52,OpenAlex
+10.11591/ijeecs.v12.i3.pp1239-1246,Developing corpora using word2vec and wikipedia for word sense disambiguation,2018,15,OpenAlex
+10.1007/s13369-018-3232-0,Multi-corpus-Based Model for Measuring the Semantic Relatedness in Short Texts (SRST),2018,19,OpenAlex
+10.1109/icacci.2018.8554695,Comparing the Performance of Neural and Statistical Sentence Embeddings on Summarization and Word Sense Disambiguation,2018,19,OpenAlex
+10.1109/isemantic.2018.8549824,Word Sense Disambiguation in Bahasa Indonesia Using SVM,2018,15,OpenAlex
+10.1109/tcbb.2018.2847336,Bioinformatic Workflow Extraction from Scientific Texts based on Word Sense Disambiguation,2018,60,OpenAlex
+10.1109/micai46078.2018.00009,Applying Semantic Similarity Measures Based on Information Content in the Evaluation of a Domain Ontology,2018,19,OpenAlex
+10.4018/ijswis.2018100105,A fuzzy logic based synonym resolution approach for automated information retrieval,2018,18,OpenAlex
+10.1088/1757-899x/407/1/012151,Rule-based Part of Speech Tagger for Indonesian Language,2018,4,OpenAlex
+10.1186/s12859-018-2339-3,Linked open data-based framework for automatic biomedical ontology generation,2018,46,OpenAlex
+10.1109/iri.2018.00024,On wordsense disambiguation through morphological transformation and semantic distance and domain link knowledge,2018,13,OpenAlex
+10.1109/icmla.2018.00109,A Novel Neural Sequence Model with Multiple Attentions for Word Sense Disambiguation,2018,31,OpenAlex
+10.1109/slt.2018.8639521,Generating Semantic Similarity Atlas for Natural Languages,2018,22,OpenAlex
+10.1109/access.2018.2851281,Effect of word sense disambiguation on neural machine translation: A case study in Korean,2018,44,OpenAlex
+10.1016/j.artmed.2018.03.002,Co-occurrence graphs for word sense disambiguation in the biomedical domain,2018,36,OpenAlex
+10.1017/s135132491700047x,A framework for enriching lexical semantic resources with distributional semantics,2018,128,OpenAlex
+10.4230/oasics.iclp.2017.1,Entity set expansion from the web via ASP,2018,9,OpenAlex
+10.1145/3177457.3177461,Neural machine translation enhancements through lexical semantic network,2018,16,OpenAlex
+10.18653/v1/p18-1230,Incorporating glosses into neural word sense disambiguation,2018,27,OpenAlex
+,Cross-lingual and supervised learning approach for Indonesian word sense disambiguation task,2018,0,tidak ditemukan
+,Leveraging gloss knowledge in neural word sense disambiguation by hierarchical co-attention,2018,0,tidak ditemukan
+,Word sense disambiguation based on word similarity calculation using word vector representation from a knowledge-based graph,2018,0,tidak ditemukan
+,Recognizing textual entailment for Arabic using semantic similarity and word sense disambiguation,2018,0,tidak ditemukan
+10.1016/j.procs.2018.10.460,Word Sense Disambiguation for Arabic Exploiting Arabic WordNet and Word Embedding,2018,36,OpenAlex
+,Simple embedding-based word sense disambiguation,2018,0,tidak ditemukan
+,Unsupervised Korean word sense disambiguation using CoreNet,2018,0,tidak ditemukan
+,Enhancing modern supervised word sense disambiguation models by semantic lexical resources,2018,0,tidak ditemukan
+,Knowledge-based word sense disambiguation using topic models,2018,0,tidak ditemukan
+10.1515/comp-2018-0015,An Optimized Lesk-Based Algorithm for Word Sense Disambiguation,2018,11,OpenAlex
+,An unsupervised word sense disambiguation system for under-resourced languages,2018,0,tidak ditemukan
+10.1016/j.procs.2018.01.062,Building sense tagged corpus using wikipedia for supervised word sense disambiguation,2018,37,OpenAlex
+10.1007/978-3-319-93782-3_13,Similarity measure for polish short texts based on wordnet-enhanced bag-of-words representation,2018,19,OpenAlex
+,Two knowledge-based methods for high-performance sense distribution learning,2018,0,tidak ditemukan
+10.1007/978-981-10-8657-1_2,A noval approach to measure the semantic similarity for information retrieval,2018,3,OpenAlex
+10.14569/ijacsa.2018.091149,Semi supervised method for detection of ambiguous word and creation of sense: Using WordNet,2018,31,OpenAlex
+10.1007/978-3-030-04015-4_59,Construction of word sense tagging corpus,2018,10,OpenAlex
+10.1007/978-3-319-77703-0_71,A candidate generation algorithm for named entities disambiguation using DBpedia,2018,15,OpenAlex
+10.1007/978-3-030-04015-4_67,Word sense comparison between DCC and GKB,2018,6,OpenAlex
+10.3233/ida-173385,Applying various distance functions and feature extraction schemes to ambiguity resolution,2018,40,OpenAlex
+,Grammatical role embeddings for enhancements of relation density in the Princeton WordNet,2018,0,tidak ditemukan
+10.1007/978-3-030-11027-7_14,Probabilistic approach for embedding arbitrary features of text,2018,12,OpenAlex
+10.1007/978-3-319-73573-3_24,Acquiring Selectional Preferences for Knowledge Base Construction,2018,9,OpenAlex
+,Distant supervision for relation extraction with multi-sense word embedding,2018,0,tidak ditemukan
+10.1007/978-3-319-99344-7_6,Evaluation of automatic tag sense disambiguation using the MIRFLICKR image collection,2018,15,OpenAlex
+,WordNet-SHP: Towards the building of a lexical database for a Peruvian minority language,2018,0,tidak ditemukan
+,Mapping natural language labels to structured web resources,2018,0,tidak ditemukan
+,Construction of Large-scale English Verbal Multiword Expression Annotated Corpus,2018,0,tidak ditemukan
+,Skeletonscore: Guiding a semantic parser to better results by example,2018,0,tidak ditemukan
+,Multilingual wordnet sense ranking using nearest context,2018,0,tidak ditemukan
+10.1109/eict48899.2019.9068810,Word Sense Disambiguation by Context Detection,2019,10,OpenAlex
+10.1109/isriti48646.2019.9034582,Lexical and Syntactic Simplification for Indonesian Text,2019,25,OpenAlex
+10.1109/ictai.2019.00052,An efficient approach for semantic relatedness evaluation based on semantic neighborhood,2019,20,OpenAlex
+10.35940/ijrte.b1482.0982s1119,Gujarati language model: Word sense disambiguation using supervised technique,2019,19,OpenAlex
+10.1109/discover47552.2019.9008031,Word Sense Disambiguation using Bidirectional LSTM,2019,19,OpenAlex
+10.1109/icoris.2019.8874871,Part of Speech Tagging for Indonesian Language using Bidirectional Long Short-Term Memory,2019,21,OpenAlex
+10.1109/icts.2019.8850957,Word Sense Disambiguation (WSD) for Indonesian homograph word meaning determination by LESK Algorithm Application,2019,9,OpenAlex
+10.1109/ijcnn.2019.8851718,KDSL: A Knowledge-Driven Supervised Learning Framework for Word Sense Disambiguation,2019,46,OpenAlex
+10.1007/s12046-019-1149-2,Word Sense Disambiguation in Bengali language using unsupervised methodology with modifications,2019,27,OpenAlex
+10.1109/icicict46008.2019.8993180,Textual Entailment based on Semantic Similarity Using WordNet,2019,22,OpenAlex
+10.1007/s10579-018-9421-3,SenseDefs: a multilingual corpus of semantically annotated textual definitions: Exploiting multiple languages and resources jointly for high-quality Word Sense Disambiguation and Entity Linking,2019,79,OpenAlex
+10.1515/psicl-2019-0013,A Weakly supervised word sense disambiguation for Polish using rich lexical resources,2019,31,OpenAlex
+10.1007/s10586-018-1899-3,Word sense disambiguation based on dependency constraint knowledge,2019,19,OpenAlex
+10.1109/icaml48257.2019.00040,Word sense disambiguation in bengali using sense induction,2019,9,OpenAlex
+10.1109/mipr.2019.00110,Metaconcepts: Isolating Context in Word Embeddings,2019,20,OpenAlex
+10.48084/etasr.2596,Knowledge-Based Method for Word Sense Disambiguation by Using Hindi WordNet,2019,11,OpenAlex
+10.1093/jamia/ocy189,DeepBioWSD: Effective deep neural word sense disambiguation of biomedical text data,2019,65,OpenAlex
+10.1007/s10844-018-0504-9,Word sense disambiguation application in sentiment analysis of news headlines: an applied approach to FOREX market prediction,2019,37,OpenAlex
+10.18653/v1/d19-1355,Glossbert: BERT for word sense disambiguation with gloss knowledge,2019,19,OpenAlex
+10.1007/978-3-030-18590-9_60,Word Sense Disambiguation with Massive Contextual Texts,2019,7,OpenAlex
+,Design and development of a knowledge-based approach for word sense disambiguation by using wordnet for Hindi,2019,0,tidak ditemukan
+10.1609/aaai.v33i01.33019943,Wsd-gan: Word sense disambiguation using generative adversarial networks,2019,5,OpenAlex
+10.26615/978-954-452-056-4_135,A quantum-like approach to word sense disambiguation,2019,62,OpenAlex
+10.1007/978-981-13-1742-2_48,Knowledge-based approach for word sense disambiguation using genetic algorithm for Gujarati,2019,11,OpenAlex
+10.18653/v1/d19-1359,SyntagNet: Challenging supervised word sense disambiguation with lexical-semantic combinations,2019,32,OpenAlex
+10.3233/kes-190399,Graph-based word sense disambiguation in Telugu language,2019,20,OpenAlex
+10.26615/978-954-452-056-4_061,Word sense disambiguation based on constrained random walks in linked semantic networks,2019,22,OpenAlex
+10.32604/cmc.2019.06068,Graph-based Chinese word sense disambiguation with multi-knowledge integration,2019,33,OpenAlex
+10.1109/access.2019.2938058,ShotgunWSD 2.0: An Improved Algorithm for Global Word Sense Disambiguation,2019,62,OpenAlex
+10.26615/978-954-452-056-4_110,Know your graph. State-of-the-art knowledge-based WSD,2019,25,OpenAlex
+10.1007/978-3-030-30809-4_40,Big data-assisted word sense disambiguation for sign language,2019,9,OpenAlex
+10.1109/access.2019.2902270,Korean-Vietnamese Neural Machine Translation System with Korean Morphological Analysis and Word Sense Disambiguation,2019,58,OpenAlex
+10.1007/978-981-13-8581-0_10,A Lemmatizer Tool for Assamese Language,2019,10,OpenAlex
+10.1609/aaai.v33i01.33016746,Leveraging web semantic knowledge in word representation learning,2019,36,OpenAlex
+10.18653/v1/s19-1014,Learning graph embeddings from WordNet-based similarity measures,2019,42,OpenAlex
+10.18653/v1/d19-1005,Knowledge enhanced contextual word representations,2019,48,OpenAlex
+10.1007/978-3-030-15640-4_9,Knowledge based system for composing sentences to summarize documents,2019,19,OpenAlex
+,Sentiment analysis on Naija-tweets,2019,0,tidak ditemukan
+10.18517/ijaseit.9.1.6387,Lexical Disambiguation (CKBD): A tool to identify and resolve semantic conflicts using Context Knowledge,2019,12,OpenAlex
+10.1075/bjl.00035.fon,Let's get into it Using contextualized embeddings as retrieval tools,2020,24,OpenAlex
+10.1109/icarcv50220.2020.9305451,Commonsense Knowledge Adversarial Dataset that Challenges ELECTRA,2020,25,OpenAlex
+10.1109/icmla51294.2020.00055,Multimodal Word Sense Disambiguation in Creative Practice,2020,46,OpenAlex
+10.1109/taai51410.2020.00055,ConSenses: Disambiguating content word groups based on knowledge base and definition embedding,2020,19,OpenAlex
+10.1016/j.websem.2020.100600,Fine-Grained Entity Linking,2020,64,OpenAlex
+10.1145/3404854,A Link Prediction Approach for Accurately Mapping a Large-scale Arabic Lexical Resource to English WordNet,2020,70,OpenAlex
+10.1016/j.ipm.2020.102348,A framework for pre-processing of social media feeds based on integrated local knowledge base,2020,78,OpenAlex
+10.1109/iccke50421.2020.9303675,Knowledge Based Word Sense Disambiguation with Distributional Semantic Expansion for the Persian Language,2020,32,OpenAlex
+10.1093/jamia/ocaa136,Use of word and graph embedding to measure semantic relatedness between unified medical language system concepts,2020,25,OpenAlex
+10.1109/ubmk50275.2020.9219389,Preliminary investigation on using semi-supervised contextual word sense disambiguation for data augmentation,2020,42,OpenAlex
+10.1109/iv51561.2020.00059,Testing QA Systems' ability in Processing Synonym Commonsense Knowledge,2020,9,OpenAlex
+10.1109/cfis49607.2020.9238679,"A Review of Algorithms, Datasets, and Criteria in Word Sense Disambiguation with a View to its Use in Islamic Texts",2020,71,OpenAlex
+10.3390/app10176052,Unsupervised predominant sense detection and its application to text classification,2020,63,OpenAlex
+10.3233/faia200359,Leveraging human prior knowledge to learn sense representations,2020,0,tidak ditemukan
+10.1111/coin.12303,The long road from performing word sense disambiguation to successfully using it in information retrieval: An overview of the unsupervised approach,2020,72,OpenAlex
+10.1109/icesc48915.2020.9155947,Survey and Gap Analysis of Word Sense Disambiguation Approaches on Unstructured Texts,2020,19,OpenAlex
+10.1109/ijcnn48605.2020.9207225,Word sense disambiguation: An evaluation study of semi-supervised approaches with word embeddings,2020,24,OpenAlex
+10.1109/cec48606.2020.9185893,Automated Machine Learning for Information Retrieval in Scientific Articles,2020,28,OpenAlex
+10.1145/3378414,Machine Normalization: Bringing Social Media Text from Non-Standard to Standard Form,2020,44,OpenAlex
+10.3390/app10113904,UPC: An open word-sense annotated parallel corpora for machine translation study,2020,48,OpenAlex
+10.1016/j.ijmedinf.2020.104101,The CLASSE GATOR (CLinical Acronym SenSE disambiGuATOR): A Method for predicting acronym sense from neonatal clinical notes,2020,34,OpenAlex
+10.1016/j.knosys.2019.105436,Bag-of-Concepts representation for document classification based on automatic knowledge acquisition from probabilistic knowledge base,2020,68,OpenAlex
+10.1109/csase48920.2020.9142115,Semantic Relevance Feedback Based on Local Context,2020,19,OpenAlex
+10.1016/j.knosys.2019.105030,Word Sense Disambiguation: A comprehensive knowledge exploitation framework,2020,50,OpenAlex
+10.1016/j.artint.2019.103215,Train-O-Matic: Supervised Word Sense Disambiguation with no (manual) effort,2020,60,OpenAlex
+10.1007/978-3-030-55393-7_24,MG-BERT: A Multi-glosses BERT Model for Word Sense Disambiguation,2020,17,OpenAlex
+,Adapted lesk algorithm based word sense disambiguation using the context information,2020,0,tidak ditemukan
+,Adapting BERT for word sense disambiguation with gloss selection objective and example sentences,2020,0,tidak ditemukan
+10.1007/978-981-15-1480-7_13,Word sense disambiguation in telugu language using knowledge-based approach,2020,7,OpenAlex
+10.18653/v1/2020.acl-main.95,Moving down the long tail of word sense disambiguation with gloss informed bi-encoders,2020,43,OpenAlex
+10.18653/v1/2020.emnlp-main.504,A synset relation-enhanced framework with a try-again mechanism for word sense disambiguation,2020,30,OpenAlex
+10.1007/978-3-030-59535-7_15,Automatic labelling of genre-specific collections for word sense disambiguation in russian,2020,26,OpenAlex
+,Exploring the limits of word sense disambiguation for Russian using automatically labelled collections,2020,0,tidak ditemukan
+10.28995/2075-7182-2020-19-119-132,Generating training data for word sense disambiguation in Russian,2020,28,OpenAlex
+,Comparison of genres in word sense disambiguation using automatically generated text collections,2020,0,tidak ditemukan
+,Personalized PageRank with syntagmatic information for multilingual word sense disambiguation,2020,0,tidak ditemukan
+,Semi-supervised Word Sense Disambiguation Using Example Similarity Graph,2020,0,tidak ditemukan
+,Does BERT make any sense? Interpretable word sense disambiguation with contextualized embeddings,2020,0,tidak ditemukan
+,Sense vocabulary compression through the semantic knowledge of wordNet for neural word sense disambiguation,2020,0,tidak ditemukan
+,PoKED: A semi-supervised system for word sense disambiguation,2020,0,tidak ditemukan
+,Try to Substitute: An Unsupervised Chinese Word Sense Disambiguation Method Based on HowNet,2020,0,tidak ditemukan
+10.3233/jifs-179701,Solving word sense disambiguation problem using combinatorial PSO,2020,21,OpenAlex
+,Word sense disambiguation for 158 languages using word embeddings only,2020,0,tidak ditemukan
+,Learning sense representation fromword representation for unsupervised word sense disambiguation (student abstract),2020,0,tidak ditemukan
+,MuLaN: Multilingual label propagation for word sense disambiguation,2020,0,tidak ditemukan
+,Estimating senses with sets of lexically related words for Polish word sense disambiguation,2020,0,tidak ditemukan
+,SENSEMBERT: Context-enhanced sense embeddings for multilingual word sense disambiguation,2020,0,tidak ditemukan
+10.1007/978-981-15-5830-6_30,A Decision Tree Based Supervised Program Interpretation Technique for Gurmukhi Language,2020,11,OpenAlex
+,One classifier for all ambiguous words: Overcoming data sparsity by utilizing sense correlations across words,2020,0,tidak ditemukan
+10.1504/ijaip.2020.108759,Scalable information retrieval system in semantic web by query expansion and ontological-based LSA ranking similarity measurement,2020,0,tidak ditemukan
+,With more contexts comes better performance: Contextualized sense embeddings for all-round word sense disambiguation,2020,0,tidak ditemukan
+10.1007/978-981-15-1081-6_22,A Semantic Approach of Building Dynamic Learner Profile Model Using WordNet,2020,2,OpenAlex
+10.18653/v1/2020.coling-main.291,"Conception: Multilingually-Enhanced, Human-Readable Concept Vector Representations",2020,66,OpenAlex
+,Making fast graph-based algorithms with graph metric embeddings,2020,0,tidak ditemukan
+,Generationary or: “How we went beyond word sense inventories and learned to gloss”,2020,0,tidak ditemukan
+10.3906/elk-1901-140,An index-based joint multilingual/cross-lingual text categorization using topic expansion via BabelNet,2020,0,tidak ditemukan
+10.1007/978-3-030-63007-2_53,Evaluation of Knowledge-Based Recognition of Spatial Expressions for Polish,2020,20,OpenAlex
+,SenseBERT: Driving some sense into BERT,2020,0,tidak ditemukan
+,From Sense to Action: A Word-Action Disambiguation Task in NLP,2020,0,tidak ditemukan
+,The STEM-ECR dataset: Grounding scientific entity references in STEM scholarly content to authoritative encyclopedic and lexicographic sources,2020,0,tidak ditemukan
+10.1007/978-3-030-58793-2_10,Towards automated taxonomy generation for grouping app reviews: A preliminary empirical study,2020,22,OpenAlex
+,FlauBERT: Unsupervised language model pre-training for French,2020,0,tidak ditemukan
+10.4018/ijcini.2020040103,Enhanced bootstrapping algorithm for automatic annotation of tweets,2020,42,OpenAlex
+10.1007/978-3-030-37734-2_2,Semantic and Morphological Information Guided Chinese Text Classification,2020,21,OpenAlex
+,Improved Clinical Abbreviation Expansion via Non-Sense-Based Approaches,2020,0,tidak ditemukan
+,EViLBERT: Learning task-agnostic multimodal sense embeddings,2020,0,tidak ditemukan
+,Exemplar guided active learning,2020,0,tidak ditemukan
+,Always Keep your Target in Mind: Studying Semantics and Improving Performance of Neural Lexical Substitution,2020,0,tidak ditemukan
+10.31724/rihjj.46.2.27,Corpus-based syntactic-semantic graph analysis: Semantic domains of the concept feeling,2020,8,OpenAlex
+10.1162/coli_a_00417,Abstractive Text Summarization: Enhancing Sequence-to-Sequence Models Using Word Sense Disambiguation and Semantic Content Generalization,2021,0,tidak ditemukan
+10.3390/app112311119,Improving the performance of vietnamese–korean neural machine translation with contextual embedding,2021,37,OpenAlex
+10.3390/electronics10232938,Word sense disambiguation using prior probability estimation based on the korean wordnet,2021,32,OpenAlex
+10.1007/s10579-020-09525-1,Sense representations for Portuguese: experiments with sense embeddings and deep neural language models,2021,48,OpenAlex
+10.3390/info12110452,A knowledge-based sense disambiguation method to semantically enhanced NL question for restricted domain,2021,46,OpenAlex
+10.1088/1742-6596/2024/1/012061,Word sense disambiguation method based on graph model and word vector,2021,8,OpenAlex
+10.1016/j.ins.2021.04.006,Deep analysis of word sense disambiguation via semi-supervised learning and neural word representations,2021,43,OpenAlex
+10.1109/rew53955.2021.00017,Knowledge-based Sense Disambiguation of Multiword Expressions in Requirements Documents,2021,25,OpenAlex
+10.19884/j.1672-5220.202012114,Word Sense Disambiguation Model with a Cache-Like Memory Module,2021,0,tidak ditemukan
+10.1016/j.ijscr.2021.106222,Bilateral primary spontaneous pneumothorax with multiple bleb performed by VATS and wedge resection: A rare case in Indonesian adult and review article,2021,12,OpenAlex
+10.1109/ijcnn52387.2021.9533571,Word Sense Disambiguation based on Sequence Topic Model using sense dependency,2021,30,OpenAlex
+10.1162/coli_a_00405,Analysis and evaluation of language models for word sense disambiguation,2021,119,OpenAlex
+10.1016/j.ipm.2021.102551,Word sense disambiguation based on context selection using knowledge-based word similarity,2021,67,OpenAlex
+10.1109/tkde.2021.3055621,Disambiguation of Semantic Relations Using Evidence Aggregation According to a Sense Inventory,2021,48,OpenAlex
+10.1109/compsac51774.2021.00256,HIR: A hybrid IR ranking model,2021,27,OpenAlex
+10.1109/icoei51242.2021.9452823,Word Sense Disambiguation Using Context Dependent Methods,2021,13,OpenAlex
+10.1007/s10772-020-09787-8,In search of a suitable method for disambiguation of word senses in Bengali,2021,33,OpenAlex
+10.1016/j.knosys.2021.106902,EDS-MEMBED: Multi-sense embeddings based on enhanced distributional semantic structures via a graph walk over word senses,2021,70,OpenAlex
+10.21817/indjcse/2021/v12i3/211203207,Removal of ambiguity of noun using multimodal approach,2021,22,OpenAlex
+10.1016/j.eswa.2020.114313,Context expansion approach for graph-based word sense disambiguation,2021,55,OpenAlex
+10.3390/app11062567,Arabic gloss wsd using bert,2021,27,OpenAlex
+10.3390/app11062488,Capsule network improved multi-head attention for word sense disambiguation,2021,40,OpenAlex
+10.1145/3459104.3459197,Redundancy Removal Method for Multi-Document Query-Based Text Summarization,2021,7,OpenAlex
+10.1371/journal.pone.0246751,Improving the state-of-the-art in Thai semantic similarity using distributional semantics and ontological information,2021,37,OpenAlex
+10.1016/j.knosys.2020.106565,Exploiting non-taxonomic relations for measuring semantic similarity and relatedness in WordNet,2021,45,OpenAlex
+,"What do you mean, doctor? A knowledge-based approach for word sense disambiguation of medical terminology",2021,0,tidak ditemukan
+10.1504/ijie.2021.112320,Word sense disambiguation in Tamil using indo-wordnet and cross-language semantic similarity,2021,0,tidak ditemukan
+10.12785/ijcds/100185,Word Sense Disambiguation in Hindi Language Using Score Based Modified Lesk Algorithm,2021,32,OpenAlex
+10.18653/v1/2021.findings-emnlp.365,Improved Word Sense Disambiguation with Enhanced Sense Representations,2021,26,OpenAlex
+10.26615/978-954-452-072-4_005,ArabGlossBERT: Fine-Tuning BERT on Context-Gloss Pairs for WSD,2021,31,OpenAlex
+10.1109/icsc50631.2021.00060,SensPick: Sense Picking for Word Sense Disambiguation,2021,38,OpenAlex
+10.4018/ijhisi.20211001.oa9,An Efficient Method for Biomedical Word Sense Disambiguation Based on Web-Kernel Similarity,2021,16,OpenAlex
+10.1609/aaai.v35i15.17609,XL-WSD: An Extra-Large and Cross-Lingual Evaluation Framework for Word Sense Disambiguation,2021,61,OpenAlex
+10.1007/978-3-030-72240-1_29,Transfer Learning and Augmentation for Word Sense Disambiguation,2021,31,OpenAlex
+,"Supervised Word Sense Disambiguation on Taiwan Hakka Polysemy with Neural Network Models: A Case Study of BUN, TUNG and LAU",2021,0,tidak ditemukan
+10.1007/978-3-030-92307-5_87,A Comparative Study of Transformers on Word Sense Disambiguation,2021,17,OpenAlex
+10.1007/978-3-030-91244-4_27,Path and Information Content-Based Structural Word Sense Disambiguation,2021,30,OpenAlex
+10.18653/v1/2021.eacl-main.36,"FEWS: Large-scale, low-shot word sense disambiguation with the dictionary",2021,29,OpenAlex
+10.3233/jifs-210934,Semantic relatedness maximisation for word sense disambiguation using a hybrid firefly algorithm,2021,39,OpenAlex
+,Persian SemCor: A bag of words sense annotated corpus for the Persian language,2021,0,tidak ditemukan
+10.1007/978-3-030-88480-2_55,A Dual-Attention Neural Network for Pun Location and Using Pun-Gloss Pairs for Interpretation,2021,22,OpenAlex
+10.26615/978-954-452-072-4_057,Semi-Supervised and Unsupervised Sense Annotation via Translations,2021,32,OpenAlex
+10.18653/v1/2021.emnlp-main.610,Connect-the-Dots: Bridging Semantics between Words and Definitions via Aligning Word Sense Inventories,2021,33,OpenAlex
+10.18653/v1/2021.emnlp-main.706,Enhancing the Context Representation in Similarity-based Word Sense Disambiguation,2021,37,OpenAlex
+10.1007/978-3-030-86159-9_12,Contextualized Knowledge Base Sense Embeddings in Word Sense Disambiguation,2021,37,OpenAlex
+10.18653/v1/2021.semeval-1.95,Lotus at SemEval-2021 Task 2: Combination of BERT and Paraphrasing for English Word Sense Disambiguation,2021,9,OpenAlex
+10.28995/20757182202120578-586,Zeroshot Crosslingual Transfer of a Gloss Language Model for Semantic Change Detection,2021,0,tidak ditemukan
+10.12785/ijcds/1001122,Efficacy of Deep Neural Embeddings based Semantic Similarity in Automatic Essay Evaluation,2021,31,OpenAlex
+10.18653/v1/2021.sustainlp-1.17,Unsupervised Contextualized Document Representation,2021,30,OpenAlex
+,The Quality of Lexical Semantic Resources: A Survey,2021,0,tidak ditemukan
+,Learning Sense-Specific Static Embeddings using Contextualised Word Embeddings as a Proxy,2021,0,tidak ditemukan
+,ContextBERT: Contextual graph representation learning in text disambiguation,2021,0,tidak ditemukan
+10.18653/v1/2021.acl-long.550,RAW-C: Relatedness of ambiguous words-in context (a new lexical resource for english),2021,48,OpenAlex
+10.1109/ialp54817.2021.9675180,A Hybrid of Rule-based and HMM-based Part-of-Speech Tagger for Indonesian,2021,14,OpenAlex
+10.1007/978-3-030-92238-2_24,Predominant Sense Acquisition with a Neural Random Walk Model,2021,25,OpenAlex
+,CAN A FRUIT FLY LEARN WORD EMBEDDINGS?,2021,0,tidak ditemukan
+10.18653/v1/2021.findings-acl.243,When Time Makes Sense: A Historically-Aware Approach to Targeted Sense Disambiguation,2021,26,OpenAlex
+10.1007/978-3-030-93417-0_1,Semi-automatic Ontology Learning for Twitter Messages Based on Semantic Feature Extraction,2021,14,OpenAlex
+10.1007/978-3-030-67664-3_37,FUSE: Multi-faceted Set Expansion by Coherent Clustering of Skip-Grams,2021,40,OpenAlex
+,BERT Has Uncommon Sense: Similarity Ranking for Word Sense BERTology,2021,0,tidak ditemukan
+10.1109/access.2021.3063234,Neural Network-Based Tree Translation for Knowledge Base Construction,2021,42,OpenAlex
+10.5593/sgem2021/2.1/s07.14,METHOD AND APPARATUS FOR AUTOMATED LINGUISTIC ONTOLOGY EXTENSION BY USING GOOGLE NGRAMS,2021,8,OpenAlex
+10.1145/3582768.3582789,A Semantic Approach to Negation Detection and Word Disambiguation with Natural Language Processing,2022,31,OpenAlex
+10.1186/s40537-022-00642-y,Real-time event detection in social media streams through semantic analysis of noisy terms,2022,72,OpenAlex
+,Word Sense Disambiguation: A Supervised Semantic Similarity based Complex Network Approach,2022,0,tidak ditemukan
+10.1016/j.jksuci.2021.07.022,An unsupervised method for word sense disambiguation,2022,47,OpenAlex
+10.1016/j.jksuci.2021.03.008,Efficient estimation of Hindi WSD with distributed word representation in vector space,2022,45,OpenAlex
+10.17576/jsm-2022-5109-04,Variability of White Spot Syndrome Virus (WSSV) Envelope Protein VP28 from Diseased Shrimp (Litopenaeus vannamei) in Indonesia,2022,79,OpenAlex
+10.1145/3487553.3524703,Biomedical Word Sense Disambiguation with Contextualized Representation Learning,2022,54,OpenAlex
+10.1016/j.csl.2021.101337,A novel word sense disambiguation approach using WordNet knowledge graph,2022,57,OpenAlex
+10.1145/3502157,A Lemmatizer for Low-resource Languages: WSD and Its Role in the Assamese Language,2022,24,OpenAlex
+10.1007/s11219-021-09570-1,Automatically generating taxonomy for grouping app reviews — a study of three apps,2022,45,OpenAlex
+10.1093/comjnl/bxaa073,MeSH-Based Semantic Indexing Approach to Enhance Biomedical Information Retrieval,2022,55,OpenAlex
+10.1055/s-0042-1742388,Disambiguating Clinical Abbreviations Using a One-Fits-All Classifier Based on Deep Learning Techniques,2022,36,OpenAlex
+10.1016/j.ijscr.2022.106800,Hemorrhagic pleural effusion in Indonesian male with pulmonary tuberculosis: A rare case,2022,11,OpenAlex
+,GPT-2 Contextual Data Augmentation for Word Sense Disambiguation,2022,0,tidak ditemukan
+10.1109/cict56698.2022.9997863,A Novel Approach to Word Sense Disambiguation for a Low-Resource Morphologically Rich Language,2022,11,OpenAlex
+,HindiWSD: A Package for Word Sense Disambiguation in Hinglish & Hindi,2022,0,tidak ditemukan
+10.1109/isia55826.2022.9993494,Swarm optimization for Arabic word sense disambiguation based on English pre-trained word embeddings,2022,21,OpenAlex
+,Word Sense Disambiguation of Corpus of Historical Japanese Using Japanese BERT Trained with Contemporary Texts,2022,0,tidak ditemukan
+10.22364/bjmc.2022.10.3.13,Towards Word Sense Disambiguation for Latvian,2022,18,OpenAlex
+10.5220/0011527600003318,Comparative Analysis of Recurrent Neural Network Architectures for Arabic Word Sense Disambiguation,2022,0,tidak ditemukan
+,Word Sense Disambiguation of French Lexicographical Examples Using Lexical Networks,2022,0,tidak ditemukan
+10.1007/978-3-030-96308-8_63,Combining Bert Representation and POS Tagger for Arabic Word Sense Disambiguation,2022,26,OpenAlex
+,Effectiveness Analysis of Word Sense Disambiguation Using Examples of Word Senses from WordNet,2022,0,tidak ditemukan
+10.1109/ialp57159.2022.9961266,PosWSD: Low-Resource Word Sense Disambiguation Model using Part Of Speech Information,2022,26,OpenAlex
+10.1007/978-3-031-10986-7_20,Word Sense Disambiguation Based on Memory Enhancement Mechanism,2022,26,OpenAlex
+10.1007/978-981-19-1122-4_25,The Role of Artificial Neural Network in Word Sense Disambiguation (WSD)—A Survey,2022,3,OpenAlex
+10.1109/icccis56430.2022.10037658,A Novel Fuzzy Graph Connectivity Measure to Perform Word Sense Disambiguation Using Fuzzy Hindi WordNet,2022,33,OpenAlex
+10.1007/978-981-16-9705-0_13,Word Sense Disambiguation for Indian Regional Language Using BERT Model,2022,15,OpenAlex
+,UAlberta at LSCDiscovery: Lexical Semantic Change Detection via Word Sense Disambiguation,2022,0,tidak ditemukan
+10.1007/978-3-031-20503-3_19,Chinese Word Sense Embedding with SememeWSD and Synonym Set,2022,48,OpenAlex
+10.1109/access.2022.3190406,Role of Genetic Algorithm in Optimization of Hindi Word Sense Disambiguation,2022,27,OpenAlex
+10.1007/978-3-030-70451-3_3,Word Sense Disambiguation Based on Graph and Knowledge Base,2022,16,OpenAlex
+10.18653/v1/2022.findings-emnlp.469,Improving HowNet-Based Chinese WSD with Translations,2022,50,OpenAlex
+10.1109/iccsmt58129.2022.00112,Research on Chinese word sense disambigution based on Prompt learning,2022,8,OpenAlex
+,Potential Idiomatic Expression (PIE)-English: Corpus for Classes of Idioms,2022,0,tidak ditemukan
+10.1007/978-3-031-10161-8_13,An Interpretable Word Sense Classifier for Human Explainable Chatbot,2022,30,OpenAlex
+,Towards Multi-Sense Cross-Lingual Alignment of Contextual Embeddings,2022,0,tidak ditemukan
+,Data Expansion Using WordNet-based Semantic Expansion and Word Disambiguation for Cyberbullying Detection,2022,0,tidak ditemukan
+10.18653/v1/2022.lchange-1.22,GlossReader at LSCDiscovery: Train to Select a Proper Gloss in English – Discover Lexical Semantic Change in Spanish,2022,17,OpenAlex
+10.1109/mlcss57186.2022.00054,EQGTL: An Ensemble Model for Relevant Question Generation using Transfer Learning,2022,16,OpenAlex
+10.18653/v1/2022.emnlp-main.173,Measuring Context-Word Biases in Lexical Semantic Datasets,2022,43,OpenAlex
+10.1016/j.amsu.2021.103209,Disseminated tuberculosis with symptoms of decreased consciousness: A rare case in Indonesian male,2022,19,OpenAlex
+10.1145/3623379,Stacking of BERT and CNN Models for Arabic Word Sense Disambiguation,2023,39,OpenAlex
+10.1145/3583780.3614809,Class-Specific Word Sense Aware Topic Modeling via Soft Orthogonalized Topics,2023,37,OpenAlex
+10.1016/j.ijscr.2023.108928,Bilateral spontaneous pneumothorax in tuberculosis and HIV patient: A case report,2023,17,OpenAlex
+10.1007/s42979-023-02116-1,A Novel Unsupervısed Graph-Based Algorıthm for Hindi Word Sense Disambiguation,2023,27,OpenAlex
+10.1016/j.ipm.2023.103452,A benchmark for evaluating Arabic contextualized word embedding models,2023,49,OpenAlex
+10.1016/j.iswa.2023.200246,Context-enhanced concept disambiguation in Wikification,2023,66,OpenAlex
+10.1145/3605777,The Contribution of Selected Linguistic Markers for Unsupervised Arabic Verb Sense Disambiguation,2023,67,OpenAlex
+10.1016/j.ijso.2023.100640,An active Indonesian male smoker with secondary spontaneous pneumothorax: A case report,2023,8,OpenAlex
+10.1145/3582496,Semantic Tagging for the Urdu Language: Annotated Corpus and Multi-Target Classification Methods,2023,103,OpenAlex
+10.1093/llc/fqac081,Deep contextual disambiguation of homonyms and polysemants,2023,7,OpenAlex
+10.1016/j.ins.2023.01.007,Evaluating semantic similarity and relatedness between concepts by combining taxonomic and non-taxonomic semantic features of WordNet and Wikipedia,2023,41,OpenAlex
+10.1145/3543507.3583191,Word Sense Disambiguation by Refining Target Word Embedding,2023,41,OpenAlex
+10.3390/app13085103,Developing an Urdu Lemmatizer Using a Dictionary-Based Lookup Approach,2023,21,OpenAlex
+10.1016/j.knosys.2023.110282,Lexical knowledge enhanced text matching via distilled word sense disambiguation,2023,55,OpenAlex
+10.1109/cict59886.2023.10455633,Modified Lesk approach for Word Sense Disambiguation in the Marathi Language,2023,15,OpenAlex
+,Word Sense Disambiguation Based on Iterative Activation Spreading with Contextual Embeddings for Sense Matching,2023,0,tidak ditemukan
+10.18653/v1/2023.findings-emnlp.14,MWE as WSD: Solving Multiword Expression Identification with Word Sense Disambiguation,2023,41,OpenAlex
+10.1109/icimcis60089.2023.10349055,Comparison of Sentiment Analysis Using Support Vector Machine and Word Sense Disambiguation,2023,10,OpenAlex
+10.1007/978-981-19-9090-8_22,An Analysis of Word Sense Disambiguation (WSD),2023,6,OpenAlex
+10.1117/12.3014074,Word sense disambiguation for low resource languages: setswana collocations,2023,14,OpenAlex
+10.13053/cys-27-2-4281,Evaluation of Stacked Embeddings for Arabic Word Sense Disambiguation,2023,0,tidak ditemukan
+10.1007/978-3-031-35248-5_23,Word Sense Disambiguation in the Biomedical Domain: Short Literature Review,2023,34,OpenAlex
+10.18653/v1/2023.semeval-1.281,UAlberta at SemEval-2023 Task 1: Context Augmentation and Translation for Multilingual Visual Word Sense Disambiguation,2023,23,OpenAlex
+10.18653/v1/2023.eacl-main.251,Semantic Specialization for Knowledge-based Word Sense Disambiguation,2023,39,OpenAlex
+10.1007/978-3-031-28725-1_14,Amharic Sentence-Level Word Sense Disambiguation Using Transfer Learning,2023,12,OpenAlex
+,All-Words Word Sense Disambiguation for Historical Japanese,2023,0,tidak ditemukan
+10.1007/978-981-19-5224-1_44,A Survey of Different Approaches for Word Sense Disambiguation,2023,32,OpenAlex
+10.1109/access.2023.3272056,Weighted Co-Occurrence Bio-Term Graph for Unsupervised Word Sense Disambiguation in the Biomedical Domain,2023,41,OpenAlex
+10.1109/gcat59970.2023.10353377,Hybrid approach for Word Sense Disambiguation in Marathi Language,2023,12,OpenAlex
+10.1007/978-3-031-41774-0_16,WSDTN a Novel Dataset for Arabic Word Sense Disambiguation,2023,19,OpenAlex
+,WordNet-based Data Augmentation for Hybrid WSD Models,2023,0,tidak ditemukan
+10.18653/v1/2023.acl-long.88,Vision Meets Definitions: Unsupervised Visual Word Sense Disambiguation Incorporating Gloss Information,2023,49,OpenAlex
+10.18653/v1/2023.semeval-1.22,OPI at SemEval-2023 Task 1: Image-Text Embeddings and Multimodal Information Retrieval for Visual Word Sense Disambiguation,2023,17,OpenAlex
+10.1109/aisp57993.2023.10134960,Comparative Analysis of Path-based Similarity Measures for Word Sense Disambiguation,2023,17,OpenAlex
+10.18653/v1/2023.semeval-1.70,TAM of SCNU at SemEval-2023 Task 1: FCLL: A Fine-grained Contrastive Language-Image Learning Model for Cross-language Visual Word Sense Disambiguation,2023,16,OpenAlex
+10.1080/03772063.2022.2098189,Improved Unsupervised Statistical Machine Translation via Unsupervised Word Sense Disambiguation for a Low-Resource and Indic Languages,2023,54,OpenAlex
+10.18653/v1/2023.semeval-1.176,Rahul Patil at SemEval-2023 Task 1: V-WSD: Visual Word Sense Disambiguation,2023,6,OpenAlex
+10.1109/itechsecom59882.2023.10435289,Challenges and Overcoming Methods for Word Sense Disambiguation,2023,17,OpenAlex
+,What do Language Models know about word senses? Zero-Shot WSD with Language Models and Domain Inventories,2023,0,tidak ditemukan
+10.5220/0011624800003393,SiameseBERT: A Bert-Based Siamese Network Enhanced with a Soft Attention Mechanism for Arabic Semantic Textual Similarity,2023,0,tidak ditemukan
+10.22266/ijies2023.0630.15,"Attention-based Sentence Extraction for Aspect-based Sentiment Analysis with Implicit Aspect Cases in Hotel Review Using Machine Learning Algorithm, Semantic Similarity, and BERT",2023,18,OpenAlex
+10.1007/978-3-031-27609-5_11,Word Sense Disambiguation from English to Indic Language: Approaches and Opportunities,2023,32,OpenAlex
+10.1109/ictai59109.2023.00086,Disjointness axioms between top-level ontology concepts as a heuristic for word similarity evaluation,2023,39,OpenAlex
+10.1007/978-3-031-42508-0_15,Removing Ambiguity in Natural Language for Generating Self-Join Queries,2023,22,OpenAlex
+10.47974/jim-1675,Word sense disambiguation: Mathematical modelling of adaptive word embedding technique for word vector,2023,0,tidak ditemukan
+10.1109/ialp61005.2023.10336981,Towards the Creation of the Filipino Wordnet: A Two-Way Approach,2023,29,OpenAlex
+10.1109/aict59525.2023.10313200,"Building a Full-text Search Index Using ""Transformer"" Neural Network",2023,17,OpenAlex
+10.1007/978-3-031-37717-4_17,Abbreviation Disambiguation: A Review of Modern Techniques to Improve Machine Reading Comprehension,2023,18,OpenAlex
+10.1109/ijcnn54540.2023.10191481,Constructing Cloze Questions Generatively,2023,31,OpenAlex
+10.21660/2023.111.4010,DETERMINATION OF LRFD ENVIRONMENTAL LOAD FACTORS OF OFFSHORE PLATFORM IN THE NORTH OF JAVA SEA AND MAKASSAR STRAIT,2023,29,OpenAlex
+10.18280/isi.290603,An Innovative Taxonomy-Driven Approach for Word Sense Disambiguation Using Conceptual Relatedness,2024,0,tidak ditemukan
+10.1145/3677524,Word Sense Disambiguation Combining Knowledge Graph and Text Hierarchical Structure,2024,34,OpenAlex
+10.1016/j.simpa.2024.100715,EnhancedBERT: A python software tailored for arabic word sense disambiguation[Formula presented],2024,12,OpenAlex
+10.1371/journal.pone.0312049,Syntactic analysis of SMOSS model combined with improved LSTM model: Taking English writing teaching as an example,2024,53,OpenAlex
+10.1016/j.ipm.2024.103740,RS-BERT: Pre-training radical enhanced sense embedding for Chinese word sense disambiguation,2024,57,OpenAlex
+10.1007/s12046-024-02495-y,Modified lesk algorithm for word sense disambiguation in Bengali,2024,25,OpenAlex
+10.1609/aaai.v38i17.29927,Quantum Interference Model for Semantic Biases of Glosses in Word Sense Disambiguation,2024,46,OpenAlex
+10.1007/s13369-023-07993-5,Discrete Student Psychology Optimization Algorithm for the Word Sense Disambiguation Problem,2024,52,OpenAlex
+10.1145/3638555,Leveraging Dual Gloss Encoders in Chinese Biomedical Entity Linking,2024,46,OpenAlex
+,Leveraging Contextual Factors for Word Sense Disambiguation in Hindi Language,2024,0,tidak ditemukan
+10.14569/ijacsa.2024.0150479,Integrating Lesk Algorithm with Cosine Semantic Similarity to Resolve Polysemy for Setswana Language,2024,32,OpenAlex
+10.1007/978-3-031-57624-9_10,State-of-the-Art Approaches to Word Sense Disambiguation: A Multilingual Investigation,2024,102,OpenAlex
+10.1007/978-3-031-70563-2_21,Models and Strategies for Russian Word Sense Disambiguation: A Comparative Analysis,2024,38,OpenAlex
+10.1109/teeccon64024.2024.10939157,Improving Word Sense Disambiguation By Adopting Refined Algorithms,2024,22,OpenAlex
+10.1117/12.3050074,Measuring Language Transferability for Cross-Lingual Word Sense Disambiguation,2024,16,OpenAlex
+10.1109/iccta64612.2024.10974774,Word Sense Disambiguation of Medical Abbreviations Using Semantic Types Classification,2024,17,OpenAlex
+10.1007/978-981-97-3180-0_31,Enhancing Word Sense Disambiguation Performance on WiC-TSV Dataset Using BERT-LSTM Model,2024,10,OpenAlex
+10.1109/ialp63756.2024.10661141,GC-PCWR+ for Word Sense Disambiguation,2024,21,OpenAlex
+,Language Pivoting from Parallel Corpora for Word Sense Disambiguation of Historical Languages: a Case Study on Latin,2024,0,tidak ditemukan
+10.14201/adcaij.31602,A Systematic Analysis of Various Word Sense Disambiguation Approaches,2024,78,OpenAlex
+10.1007/978-3-031-61298-5_5,State of the Art Analysis of Word Sense Disambiguation,2024,44,OpenAlex
+,A Word Sense Disambiguation Method Based on Multiple Sense Graph,2024,0,tidak ditemukan
+10.1016/j.jksuci.2023.101911,EnhancedBERT: A feature-rich ensemble model for Arabic word sense disambiguation with statistical analysis and optimized data collection,2024,58,OpenAlex
+,KSAA-CAD Shared Task: Contemporary Arabic Dictionary for Reverse Dictionary and Word Sense Disambiguation,2024,0,tidak ditemukan
+10.18653/v1/2024.emnlp-main.290,FOOL ME IF YOU CAN! An Adversarial Dataset to Investigate the Robustness of LMs in Word Sense Disambiguation,2024,26,OpenAlex
+10.1109/access.2024.3453912,Naïve Bayes Approach for Word Sense Disambiguation System with a Focus on Parts-of-Speech Ambiguity Resolution,2024,31,OpenAlex
+10.1049/icp.2024.3984,WSD TASK BASED ON CHINESE BERT MODEL,2024,0,tidak ditemukan
+10.1007/978-3-031-47224-4_1,A Hybrid Framework for Implementing Modified K-Means Clustering Algorithm for Hindi Word Sense Disambiguation,2024,12,OpenAlex
+,Analysis of cross-linguality of XL-WSD dataset: A comparative study of Japanese and Dutch,2024,0,tidak ditemukan
+10.1117/12.3050015,Disambiguating Setswana Conjunctions with BERT-Based Models,2024,13,OpenAlex
+,Strengthening the WiC: New polysemy dataset in Hindi and lack of cross lingual transfer,2024,0,tidak ditemukan
+,ASOS at KSAA-CAD 2024: One Embedding is All You Need for Your Dictionary,2024,0,tidak ditemukan
+,Similarity-Based Cluster Merging for Semantic Change Modeling,2024,0,tidak ditemukan
+10.1109/delcon64804.2024.10866615,Smart MCQ Generation using KeyBERT and BERT Based Models,2024,16,OpenAlex
+,CWTM: Leveraging Contextualized Word Embeddings from BERT for Neural Topic Modeling,2024,0,tidak ditemukan
+,Detection of Polysemy and Ambiguity in Japanese Adjectives Using Corpora,2024,0,tidak ditemukan
+10.1109/tcyb.2024.3398692,Pretrained Quantum-Inspired Deep Neural Network for Natural Language Processing,2024,69,OpenAlex
+,Enhancing Translation Quality by Leveraging Semantic Diversity in Multimodal Machine Translation,2024,0,tidak ditemukan
+10.18653/v1/2024.semeval-1.119,TECHSSN1 at SemEval-2024 Task 10: Emotion Classification in Hindi-English Code-Mixed Dialogue using Transformer-based Models,2024,12,OpenAlex
+10.2196/56955,Disambiguating Clinical Abbreviations by One-to-All Classification: Algorithm Development and Validation Study,2024,51,OpenAlex
+10.1109/picet60765.2024.10716103,Automated Summarization and Question Generation for Efficient Information Extraction,2024,17,OpenAlex
+10.1109/icetsis61505.2024.10459537,"Website Sustainability Disclosure, Government Size, and Human Development: Evidence from Indonesian Local Governments",2024,18,OpenAlex
+10.1080/0952813x.2022.2135612,Enhanced unsupervised neural machine translation by cross lingual sense embedding and filtered back-translation for morphological and endangered Indic languages,2024,46,OpenAlex
+10.1109/ic3se62002.2024.10592874,A Comprehensive Survey of Abstractive Text Summarization Techniques,2024,44,OpenAlex
+,Applying Transfer Learning to German Metaphor Prediction,2024,0,tidak ditemukan
+10.1109/isriti64779.2024.10963427,Comparing Transformer Models in Their Ability to Screen the Best Applicants for a Job Search,2024,16,OpenAlex
+10.71086/iajse/v12i4/iajse12116,Developing a Hybrid Word Embedding Model Using Contextual Information and Classification Algorithms,2025,29,OpenAlex
+10.3844/jcssp.2025.2631.2646,Few-shot Fine-tuning of BERT Multilingual for Hindi Word Sense Disambiguation,2025,17,OpenAlex
+10.5281/zenodo.17387818,Artificial Intelligence–Driven Knowledge Management in Academic Libraries: A Framework for Enhancing Information Retrieval Efficiency and User-Centred Service Delivery,2025,0,tidak ditemukan
+10.1007/s10579-025-09874-9,Hybrid translation for sign languages: combining rule-based and neural machine translation in a low-resource scenario,2025,61,OpenAlex
+10.1016/j.nlp.2025.100180,MAEVa: A hybrid approach for matching agroecological experiment variables,2025,79,OpenAlex
+10.1145/3767160,Gamified Crowd-sourcing for Word Sense Disambiguation of Turkish,2025,55,OpenAlex
+10.1145/3746252.3761624,RuSemCor: A Word Sense Disambiguation corpus for Russian,2025,38,OpenAlex
+10.3390/computers14090402,Optimising Contextual Embeddings for Meaning Conflation Deficiency Resolution in Low-Resourced Languages,2025,36,OpenAlex
+10.1016/j.jeap.2025.101557,A meaning-based academic vocabulary list,2025,39,OpenAlex
+10.3233/shti251228,Abbreviation Expansion Using a Single Word as Context,2025,0,tidak ditemukan
+10.1145/3703935.3704105,Word Sense Disambiguation for Setswana Using Transformer-Based Models,2025,20,OpenAlex
+10.48084/etasr.9975,Marathi Word Sense Disambiguation through unsupervised K-Means Clustering,2025,18,OpenAlex
+10.1142/s0219649224500357,MeSH-Based Semantic Weighting Scheme to Enhance Document Indexing: Application on Biomedical Document Classification,2025,40,OpenAlex
+10.1145/3719293,"Urdu Word Sense Disambiguation: Leveraging Contextual Stacked Embedding, Siamese Transformer Encoder 1DCNN-BiLSTM, and Gloss Data Augmentation",2025,62,OpenAlex
+10.3390/math13050864,A Context-Preserving Tokenization Mismatch Resolution Method for Korean Word Sense Disambiguation Based on the Sejong Corpus and BERT,2025,21,OpenAlex
+10.3390/make7010010,Unsupervised Word Sense Disambiguation Using Transformer’s Attention Mechanism,2025,21,OpenAlex
+10.18280/ijsse.150310,A Hybrid Semantic Enrichment Approach for Multi-Label Toxic Speech Detection,2025,46,OpenAlex
+10.1145/3707292.3707396,Investigation of Semantic Relevance Between Different English Modal Verbs by Attribute Partial Ordered Structure Diagram,2025,6,OpenAlex
+10.1007/978-3-031-81342-9_12,Word Sense Disambiguation for BODO Language Using Simplified LESK,2025,19,OpenAlex
+10.22266/ijies2025.0331.42,Word Sense Disambiguation and Location Named Entity Recognition for Madurese-Indonesian Rule-based Machine Translation,2025,31,OpenAlex
+10.1007/978-3-031-79164-2_23,Enhancing Arabic Word Sense Disambiguation with Ensemble BERT-Based Models,2025,19,OpenAlex
+10.1007/978-3-031-81935-3_17,Unsupervised Approach for Word Sense Disambiguation in Bengali,2025,13,OpenAlex
+10.1007/978-3-031-80438-0_3,Exploring the Impact of Stop Words and Particles on Arabic Word Sense Disambiguation,2025,17,OpenAlex
+10.1109/caibda65784.2025.11183214,BERT-Based Word Sense Disambiguation with Multi-Scale Feature Fusion,2025,12,OpenAlex
+,"A Survey of Word Sense Disambiguation: Applications, Approaches and Future Directions",2025,0,tidak ditemukan
+10.1109/ictas64866.2025.11155589,A Bibliometric Analysis of Techniques for Word Sense Disambiguation in Morphologically Rich Languages,2025,25,OpenAlex
+10.1109/access.2025.3536300,A Hybrid Contextual Embedding and Hierarchical Attention for Improving the Performance of Word Sense Disambiguation,2025,73,OpenAlex
+10.1109/cins67018.2025.11412096,"Quantum State Embeddings and Fidelity Clustering: Advancing Hindi Word Sense Disambiguation : ional Intelligence and Network Systems (CINS 2025), BITS Pilani, Dubai Campus, Dubai, UAE",2025,16,OpenAlex
+,Word Sense Disambiguation in the Uzbek Language,2025,0,tidak ditemukan
+10.18653/v1/2025.gwc-1.20,Word Sense Disambiguation with Large Language Models: Casing Bulgarian,2025,8,OpenAlex
+10.1109/icicnis66685.2025.11315836,Quantum-Enhanced Word Sense Disambiguation using Quantum Parallelism and Hybrid Quantum-Classical Models,2025,24,OpenAlex
+10.1049/icp.2025.1554,Comprehensive Analysis for Assessing the Effectiveness in the Implementation of Word Sense Disambiguation in the Gujarati Language,2025,0,tidak ditemukan
+10.13053/cys-29-3-5920,"Little Wins: Collecting, Preparing and Publishing Resources for Assamese Word Sense Disambiguation",2025,0,tidak ditemukan
+10.1109/discover66922.2025.11259011,Embedding Digital News Titles Using WordNet Knowledge and WSD over BERT Model,2025,20,OpenAlex
+10.1109/icnlp65360.2025.11108362,Exploring the Impact of Temperature on Large Language Models: A Case Study for Classification Task Based on Word Sense Disambiguation,2025,21,OpenAlex
+10.12785/ijcds/1571048639,Word Sense Disambiguation Task For Bodo Language Using Attention Based Deep CNN Architecture,2025,0,tidak ditemukan
+10.1109/reacs67479.2025.11413321,Cross-Lingual Commonsense Reasoning Using XLM-R,2025,14,OpenAlex
+10.1007/978-981-95-0020-8_22,Definition Modeling for WSD and Semantic Perplexity-BERT Composite Score (SPBS),2025,17,OpenAlex
+10.18653/v1/2025.naacl-long.358,SANDWiCH: Semantical Analysis of Neighbours for Disambiguating Words in Context ad Hoc,2025,73,OpenAlex
+10.1109/aiccsa66935.2025.11315375,A Fuzzy and Multiple-Context Approach for Semantic Similarity by using BabelNet,2025,27,OpenAlex
+,The Meaning of Beatus: Disambiguating Latin with Contemporary AI Models,2025,0,tidak ditemukan
+10.1109/ictc66702.2025.11388076,Prompt Disambiguation for Text-to-Image Generation,2025,13,OpenAlex
+10.1109/iraset64571.2025.11008044,Context-based Word Definition Classification for Arabic: Leveraging Pre-trained Language Models,2025,12,OpenAlex
+10.1109/icicnct66124.2025.11232923,Adapter-Enhanced XLM-RoBERTa for Cognitive Natural Language Understanding in Low-Resource Languages,2025,14,OpenAlex
+10.1007/978-3-031-82377-0_67,The Semantic Implications of the Arabic Language: Exploring Meaning Through Intelligent Algorithms in Machine Learning,2025,12,OpenAlex
+10.18653/v1/2025.acl-long.113,How Much Do Encoder Models Know About Word Senses?,2025,59,OpenAlex
+10.5281/zenodo.11425252,ENHANCING A CONTEXT-BASED SUPERVISED MACHINE LEARNING MODEL FOR ACCURATE DISAMBIGUATION OF ENGLISH POLYSEMOUS WORD SENSES,2025,0,tidak ditemukan
+10.7717/peerj-cs.2635,Resolving ambiguity in natural language for enhancement of aspect-based sentiment analysis of hotel reviews,2025,53,OpenAlex
+10.18653/v1/2025.acl-long.178,TEACH: A Contrastive Knowledge Adaptive Distillation Framework for Classical Chinese Understanding,2025,33,OpenAlex
+10.1109/isaics66888.2025.11350098,Multi-Granularity Synonym Representation Learning with Graph Neural Networks,2025,12,OpenAlex
+10.18653/v1/2025.conll-1.24,Construction Identification and Disambiguation Using BERT: A Case Study of NPN,2025,52,OpenAlex
+10.18653/v1/2025.findings-naacl.178,"Thank You, Stingray: Multilingual Large Language Models Can Not (Yet) Disambiguate Cross-Lingual Word Senses",2025,61,OpenAlex
+10.1109/icercs65898.2025.11581128,An Agent-Based Early Warning System for Predicting Suicidal Ideation from Social Media and Wearable Data,2025,25,OpenAlex
+10.1007/s10791-026-10155-4,Small language models efficacy prototyped for Oromo word sense disambiguation,2026,23,OpenAlex
+10.1007/s41060-025-00979-6,Arabic word sense disambiguation: a survey in the era of transformer-based models,2026,46,OpenAlex
+10.1038/s41598-026-61720-2,Low resource word sense disambiguation in Oromo with fine tuned small transformers,2026,12,OpenAlex
+10.1007/s10115-026-02920-0,Biomedical word sense disambiguation based on capsule gated recurrent unit,2026,22,OpenAlex
+10.1007/s44163-026-01511-w,Evaluating adaptation strategies for low resource word sense disambiguation in Oromo using the BERT base multilingual cased model,2026,20,OpenAlex
+10.1007/s42044-026-00409-1,Word sense mining: from itemsets to wordsets for word sense disambiguation,2026,33,OpenAlex
+10.1016/j.knosys.2026.116932,Word sense disambiguation approach for Moroccan dialect using large language models and a sense inventory,2026,41,OpenAlex
+10.1007/s10489-026-07492-8,Context-aware semantic similarity measurement for unsupervised word sense disambiguation,2026,50,OpenAlex
+10.1007/s10586-026-06625-5,Unveiling the semantic potential of BERT for unsupervised Chinese WSD via non-linear semantic sharpening,2026,35,OpenAlex
+10.1145/3829077,KAAN-GNN-BERT: A Knowledge-Aware Tripartite Graph-Integrated Transformer for Semi-Supervised Word Sense Disambiguation,2026,44,OpenAlex
+10.1145/3837069,Large-Scale Word Sense Tagging in Contemporary Japanese: An All-Words Word Sense Disambiguation Approach for 180 Million Words,2026,25,OpenAlex
+10.11591/eei.v15i4.11680,Dynamic alpha factor optimization for hybrid semantic similarity in french word sense disambiguation,2026,25,OpenAlex
+10.7716/aem.v15i3.3540,Use BiLSTM with Attention Mechanism to Optimize the Accuracy of Word Meaning Correspondence in Technical Texts,2026,0,tidak ditemukan
+10.3390/bdcc10060181,Context-Oriented Method for Resolving Lexical Ambiguities in Speech Synthesis for a Low-Resource Language,2026,24,OpenAlex
+10.1007/s10579-026-09920-0,Building a semantic resource for the Moroccan dialect: a hybrid approach with LeOnI and semantic similarity,2026,29,OpenAlex
+10.5281/zenodo.20497394,A MEDOID-BASED SEMI-SUPERVISED CLUSTERING APPROACH FOR WORD SENSE DISAMBIGUATION IN TELUGU,2026,0,tidak ditemukan
+10.1108/k-09-2024-2351,Integrating techniques of social network analysis and word embedding for word sense disambiguation,2026,52,OpenAlex
+10.21015/vtse.v14i2.2478,HomonymSenseNet: A Context-Aware Transformer Framework with Dynamic Sense Memory and Adaptive Negative Sampling for Semantic Representation Learning,2026,35,OpenAlex
+,Arabic Word Sense Disambiguation: A Comprehensive Review of Techniques and Applications,2026,0,tidak ditemukan
+10.1177/30504554251374990,Pre-Trained Word Embeddings With Discrete Rat Swarm Optimizer to Improve Word Sense Disambiguation,2026,57,OpenAlex
+10.1109/icodsa71861.2026.11754758,Indonesian Word Sense Disambiguation Using KBBI Based Wordnet Contextual Embeddings,2026,14,OpenAlex
+10.1109/scse70081.2026.11499812,Word Sense Disambiguation: Resolving Lexical Ambiguity in Word-Level Translation - Tamil-to-English,2026,9,OpenAlex
+,Contextual Embedding for Word Sense Disambiguation,2026,0,tidak ditemukan
+10.1109/ecnct70535.2026.11661395,Biomedical Word Sense Disambiguation via Multi-Source Knowledge Fusion and Dynamic Enhancement,2026,8,OpenAlex
+10.1007/978-981-95-3058-8_41,PolyBERT: Fine-Tuned Poly Encoder BERT-Based Model for Word Sense Disambiguation,2026,22,OpenAlex
+10.1016/j.procs.2026.04.189,Word Sense Disambiguation Algorithm for Pre-trained Language Models Integrating Bilingual Corpus Knowledge,2026,7,OpenAlex
+10.1007/978-3-031-96177-9_8,Out-of-Dictionary Meanings Detecting Using Word-Sense Disambiguation Algorithms,2026,28,OpenAlex
+10.1007/978-3-032-05855-3_36,Improving Malayalam Word Sense Disambiguation by Exploiting Various Semantic Features and Vectorization Methods,2026,34,OpenAlex
+10.1109/usbereit70063.2026.11580903,Problems in Disambiguating Polysemous Words in Agglutinative Languages and Computational Approaches: A Word Sense Disambiguation Case Study in Uzbek,2026,8,OpenAlex
+10.1109/iccmrai67732.2026.11723550,An Explainable BioBERT-Based Word Sense Disambiguation Framework for Accurate Clinical Text Understanding in Healthcare Systems,2026,10,OpenAlex
+10.18280/isi.310511,Knowledge-Enriched SBERT Re-Ranking for Dialectal French Word Sense Disambiguation,2026,0,tidak ditemukan
+10.14445/22315381/ijett-v74i9p139,Hybrid Contextual Embedding Framework for Low-Resource Gujarati Word Sense Disambiguation,2026,39,OpenAlex
+10.18653/v1/2026.semeval-1.371,ZYC at SemEval-2026 Task 5: Application of BERT-based Contextual Embeddings Similarity for WSD,2026,12,OpenAlex
+10.1109/icnpcv69434.2026.11708782,Context-Aware Lexical Semantic Modeling Using Large Language Models for Low-Resource Languages,2026,14,OpenAlex
+10.14445/23488549/ijece-v13i7p104,Enhancing Hindi Word Sense Disambiguation Using Supervised Logistic Regression and Contextual Features,2026,37,OpenAlex
+10.1109/ickecs70176.2026.11527541,Semantic Analysis and Knowledge-based Approach for Identifying right sense on Kannada text,2026,20,OpenAlex
+10.18653/v1/2026.semeval-1.306,blue at SemEval-2026 Task 5: NarrBERT: Narrative-Aware BERT for Word Sense Disambiguation,2026,9,OpenAlex
+,Advancing Lexical Semantics Analysis Using Deep Learning Models for Contemporary English Language Evolution,2026,0,tidak ditemukan
+10.1007/978-3-032-16883-2_6,Application of Artificial Intelligence for Interdisciplinary Polysemous Dictionaries,2026,9,OpenAlex
+10.1109/icisc69558.2026.11681135,Graph-Based Emotion Sense Fusion Model for Contextual Sentiment Interpretation,2026,13,OpenAlex
+10.18653/v1/2026.semeval-1.314,Guys_LLM at SemEval-2026 Task 5: NLI-Informed Regression for Graded Word-Sense Plausibility in Narrative Contexts,2026,11,OpenAlex
+10.1109/iccraids67816.2026.11519674,Contextual Models for Indonesian Abbreviation Disambiguation and Expansion,2026,14,OpenAlex
+10.1109/icisc69558.2026.11681476,Semantic Disambiguation Transformer for Multimodal Emotion Understanding,2026,12,OpenAlex
+,A CNN-Based Hybrid Approach for Semantic Textual Similarity in Kannada–English Language Pair,2026,0,tidak ditemukan
+10.1007/978-3-032-16758-3_28,Visuals as a Context for NLP Systems When Dealing with Linguistic Polysemy,2026,35,OpenAlex
+10.1109/iccmrai67732.2026.11724329,Adaptive Deep Learning Framework for Lexical Sense Disambiguation in Extensive Documents,2026,5,OpenAlex
+10.18653/v1/2026.lchange-1.10,Using BERT to explore lexical semantic change of prepositions,2026,18,OpenAlex
+,Smart Water Automation System,2026,0,tidak ditemukan
+10.1109/ccic68129.2026.11486091,A Context-Aware Disambiguation Framework for Robust MBTI Inference From Social Media,2026,7,OpenAlex
+10.7717/peerj-cs.3601,Design of traditional culture recommendation platform based on multimodal data mining and multivector lexical segmentation,2026,23,OpenAlex
+10.1007/978-981-95-7078-2_42,Metaphor as Semantic Divergence: Bridging Cognitive Linguistics and Artificial Intelligence Through a Word-Sentence Discrepancy Model,2026,13,OpenAlex
+,NEUROSYMBOLIC-HOMONYMSENSENET: INTEGRATING KNOWLEDGE GRAPH REASONING AND DYNAMIC SENSE MEMORY FOR EXPLAINABLE SEMANTIC REPRESENTATION LEARNING,2026,0,tidak ditemukan

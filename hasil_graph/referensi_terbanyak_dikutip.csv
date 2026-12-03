@@ -1,0 +1,201 @@
+﻿ref_id,judul,tahun,dikutip_oleh_n_jurnal
+10.1145/1459352.1459355,Word sense disambiguation: A survey,2009,138
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,1986,96
+10.1145/219717.219748,WordNet: a lexical database for English,1995,88
+10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2019,79
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,2017,75
+10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,2019,62
+10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,2013,57
+10.48550/arxiv.1301.3781,Efficient Estimation of Word Representations in Vector Space,2013,56
+10.1007/3-540-45715-1_11,An Adapted Lesk Algorithm for Word Sense Disambiguation Using WordNet,2002,54
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",2012,53
+10.3115/v1/d14-1162,Glove: Global Vectors for Word Representation,2014,51
+oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,2010,50
+10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,2015,50
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,2014,48
+10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",2007,47
+oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,2014,46
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,2017,46
+oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,2013,44
+10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,2016,44
+10.18653/v1/n18-1202,Deep Contextualized Word Representations,2018,41
+10.3115/1075671.1075742,A semantic concordance,1993,40
+10.18653/v1/2020.acl-main.95,Moving Down the Long Tail of Word Sense Disambiguation with Gloss Informed Bi-encoders,2020,40
+oa:W135437175,The English all-words task,2004,38
+10.48550/arxiv.1907.11692,RoBERTa: A Robustly Optimized BERT Pretraining Approach,2019,38
+10.48550/arxiv.1310.4546,Distributed Representations of Words and Phrases and their Compositionality,2013,37
+10.48550/arxiv.1810.04805,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2018,37
+10.3115/1609067.1609070,Personalizing PageRank for word sense disambiguation,2009,34
+10.24963/ijcai.2021/593,Recent Trends in Word Sense Disambiguation: A Survey,2021,34
+10.7551/mitpress/7287.001.0001,WordNet: An Electronic Lexical Database,1998,33
+oa:W2127128140,Extended gloss overlaps as a measure of semantic relatedness,2003,33
+10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,2018,33
+10.18653/v1/2020.acl-main.255,Breaking Through the 80% Glass Ceiling: Raising the State of the Art in Word Sense Disambiguation by Incorporating Knowledge Graph Information,2020,32
+10.48550/arxiv.1706.03762,Attention Is All You Need,2017,29
+10.1609/aaai.v34i05.6402,SensEmBERT: Context-Enhanced Sense Embeddings for Multilingual Word Sense Disambiguation,2020,28
+10.48550/arxiv.1603.07012,Semi-supervised Word Sense Disambiguation with Neural Models,2016,27
+10.1109/tpami.2009.36,An Experimental Study of Graph Connectivity for Unsupervised Word Sense Disambiguation,2009,25
+10.18653/v1/p19-1569,Language Modelling Makes Sense: Propagating Representations through WordNet for Full-Coverage Word Sense Disambiguation,2019,25
+10.18653/v1/p19-1568,Zero-shot Word Sense Disambiguation using Sense Definition Embeddings,2019,25
+10.1109/icsc.2007.87,Unsupervised Graph-basedWord Sense Disambiguation Using Measures of Word Semantic Similarity,2007,24
+10.18653/v1/k16-1006,context2vec: Learning Generic Context Embedding with Bidirectional LSTM,2016,24
+10.1016/j.knosys.2019.105030,Word Sense Disambiguation: A comprehensive knowledge exploitation framework,2019,24
+10.48550/arxiv.1606.03568,Word Sense Disambiguation using a Bidirectional LSTM,2016,23
+10.1609/aaai.v32i1.12027,Knowledge-based Word Sense Disambiguation using Topic Models,2018,23
+10.18653/v1/d19-1533,Improved Word Sense Disambiguation Using Pre-Trained Contextualized Word Representations,2019,23
+10.3115/v1/d14-1110,A Unified Model for Word Sense Representation and Disambiguation,2014,22
+10.3115/981732.981751,Verbs semantics and lexical selection,1994,22
+10.3115/1075812.1075866,Using a semantic concordance for sense identification,1994,22
+10.1093/ijl/3.4.235,Introduction to WordNet: An On-line Lexical Database *,1990,21
+10.1162/tacl_a_00051,Enriching Word Vectors with Subword Information,2017,21
+10.18653/v1/2019.gwc-1.14,Sense Vocabulary Compression through the Semantic Knowledge of WordNet for Neural Word Sense Disambiguation,2019,21
+10.18653/v1/2020.emnlp-main.285,With More Contexts Comes Better Performance: Contextualized Sense Embeddings for All-Round Word Sense Disambiguation,2020,21
+oa:W1510514866,English Tasks: All-Words and Verb Lexical Sample,2001,20
+10.3115/981658.981684,Unsupervised word sense disambiguation rivaling supervised methods,1995,20
+oa:W2148125485,Word Sense Disambiguation Improves Information Retrieval,2012,20
+10.18653/v1/d18-1170,Leveraging Gloss Knowledge in Neural Word Sense Disambiguation by Hierarchical Co-Attention,2018,20
+10.7551/mitpress/7287.003.0018,Combining Local Context and WordNet Similarity for Word Sense Identification,1998,19
+10.48550/arxiv.cmp-lg/9709008,Semantic Similarity Based on Corpus Statistics and Lexical Taxonomy,1997,19
+10.1109/tpami.2005.149,Structural semantic interconnections: a knowledge-based approach to word sense disambiguation,2005,19
+10.18653/v1/k15-1037,One Million Sense-Tagged Instances for Word Sense Disambiguation and Induction,2015,19
+10.3115/v1/p15-1173,AutoExtend: Extending Word Embeddings to Embeddings for Synsets and Lexemes,2015,18
+10.1162/coli_a_00405,Analysis and Evaluation of Language Models for Word Sense Disambiguation,2021,18
+oa:W1880262756,Latent dirichlet allocation,2003,17
+10.3115/v1/n15-1035,Semi-Supervised Word Sense Disambiguation Using Word Embeddings in General and Specific Domains,2015,17
+10.18653/v1/2021.naacl-main.371,ESC: Redesigning WSD with Extractive Sense Comprehension,2021,17
+10.18653/v1/2021.emnlp-main.112,ConSeC: Word Sense Disambiguation as Continuous Sense Comprehension,2021,17
+oa:W2130337399,Automatic word sense discrimination,1998,16
+oa:W1525367170,The SENSEVAL-3 English Lexical Sample Task,2004,16
+10.1162/coli_a_00274,A Game-Theoretic Approach to Word Sense Disambiguation,2016,16
+10.1162/coli_a_00202,A Large-Scale Pseudoword-Based Evaluation Framework for State-of-the-Art Word Sense Disambiguation,2014,15
+10.1016/j.artint.2016.07.005,Nasari: Integrating explicit knowledge and corpus statistics for a multilingual representation of concepts and entities,2016,15
+10.18653/v1/d19-1410,Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks,2019,15
+10.3390/app11062567,Arabic Gloss WSD Using BERT,2021,15
+10.18653/v1/2020.acl-main.747,Unsupervised Cross-lingual Representation Learning at Scale,2020,15
+oa:W2102153514,BabelNet: Building a Very Large Multilingual Semantic Network,2010,14
+oa:W1647729745,An Information-Theoretic Definition of Similarity,1998,14
+10.48550/arxiv.cmp-lg/9511007,Using Information Content to Evaluate Semantic Similarity in a Taxonomy,1995,14
+10.1109/21.24528,Development and application of a metric on semantic nets,1989,14
+10.3115/1118693.1118699,An empirical evaluation of knowledge sources and learning algorithms for word sense disambiguation,2002,14
+oa:W2150034910,Knowledge-Rich Word Sense Disambiguation Rivaling Supervised Systems,2010,14
+10.3115/1621474.1621480,SemEval-2007 task 07: coarse-grained English all-words task,2007,14
+10.1016/j.ipm.2021.102551,Word sense disambiguation based on context selection using knowledge-based word similarity,2021,14
+oa:W1563163909,Graph connectivity measures for unsupervised word sense disambiguation,2007,13
+10.1007/bf00136984,A method for disambiguating word senses in a large corpus,1992,13
+10.1186/1471-2105-12-223,Exploiting MeSH indexing in MEDLINE to generate a data set for word sense disambiguation,2011,13
+oa:W1555354714,Word Sense Disambiguation: Algorithms and Applications,2007,13
+10.18653/v1/d17-1008,Train-O-Matic: Large-Scale Supervised Word Sense Disambiguation in Multiple Languages without Manual Training Data,2017,13
+10.1016/j.ins.2018.02.047,Word sense disambiguation: A complex network approach,2018,13
+10.48550/arxiv.1909.11942,ALBERT: A Lite BERT for Self-supervised Learning of Language Representations,2020,13
+10.1162/coli_a_00237,SimLex-999: Evaluating Semantic Models With (Genuine) Similarity Estimation,2015,12
+10.3115/1220575.1220672,Word-sense disambiguation for machine translation,2005,12
+oa:W2164019165,Improving Word Representations via Global Context and Multiple Word Prototypes,2012,12
+10.1080/00437956.1954.11659520,Distributional Structure,1954,12
+10.18653/v1/w16-1620,Making Sense of Word Embeddings,2016,12
+10.3115/1073083.1073135,BLEU: a method for automatic evaluation of machine translation,2001,12
+10.1613/jair.1.11259,From Word To Sense Embeddings: A Survey on Vector Representations of Meaning,2018,12
+oa:W2844549935,Word Sense Disambiguation Based on Word Similarity Calculation Using Word Vector Representation from a Knowledge-based Graph,2018,12
+10.18653/v1/2020.acl-main.423,SenseBERT: Driving Some Sense into BERT,2020,12
+10.18653/v1/2020.acl-demos.6,Personalized PageRank with Syntagmatic Information for Multilingual Word Sense Disambiguation,2020,12
+10.1016/j.procs.2018.10.460,Word Sense Disambiguation for Arabic Exploiting Arabic WordNet and Word Embedding,2018,12
+10.3115/v1/p15-1010,SensEmbed: Learning Sense Embeddings for Word and Relational Similarity,2015,11
+10.3115/1220575.1220627,Unsupervised large-vocabulary word sense disambiguation with graph-based algorithms for sequence data labeling,2005,11
+10.1007/978-1-4020-4809-8,Word Sense Disambiguation: Algorithms and Applications,2006,11
+10.3115/v1/p14-5010,The Stanford CoreNLP Natural Language Processing Toolkit,2014,11
+10.1016/s0169-7552(98)00110-x,The anatomy of a large-scale hypertextual Web search engine,1998,11
+oa:W6691618750,,,11
+10.18653/v1/w18-2505,The risk of sub-optimal use of Open Source NLP Software: UKB is inadvertently state-of-the-art in knowledge-based WSD,2018,11
+10.18653/v1/n19-1128,WiC: the Word-in-Context Dataset for Evaluating Context-Sensitive Meaning Representations,2019,11
+10.18653/v1/d19-1359,SyntagNet: Challenging Supervised Word Sense Disambiguation with Lexical-Semantic Combinations,2019,11
+10.48550/arxiv.1909.10430,Does BERT Make Any Sense? Interpretable Word Sense Disambiguation with Contextualized Embeddings,2019,11
+10.18653/v1/2020.findings-emnlp.4,Adapting BERT for Word Sense Disambiguation with Gloss Selection Objective and Example Sentences,2020,11
+10.18653/v1/2020.emnlp-main.504,A Synset Relation-enhanced Framework with a Try-again Mechanism for Word Sense Disambiguation,2020,11
+10.1016/j.jksuci.2021.07.022,An unsupervised method for word sense disambiguation,2021,11
+10.1108/eb026526,A STATISTICAL INTERPRETATION OF TERM SPECIFICITY AND ITS APPLICATION IN RETRIEVAL,1972,10
+oa:W2164973920,Multi-Prototype Vector-Space Models of Word Meaning,2010,10
+oa:W1576423642,eXtended WordNet: progress report,2001,10
+10.1007/3-540-36456-0_24,Using Measures of Semantic Relatedness for Word Sense Disambiguation,2003,10
+10.1016/j.jbi.2013.08.008,Evaluating measures of semantic similarity and relatedness to disambiguate terms in biomedical text,2013,10
+oa:W1731244441,Introduction to the special issue on word sense disambiguation: the state of the art,1998,10
+oa:W2136925175,Improving Statistical Machine Translation Using Word Sense Disambiguation,2007,10
+10.1016/j.knosys.2016.07.030,Word sense disambiguation based sentiment lexicons for sentiment classification,2016,10
+10.3115/1075527.1075579,One sense per discourse,1992,10
+oa:W2964121744,Adam: A Method for Stochastic Optimization,2015,10
+10.48550/arxiv.1910.10683,Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer,2019,10
+10.48550/arxiv.1910.01108,"DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter",2019,10
+10.3390/fi11050114,Word Sense Disambiguation Using Cosine Similarity Collaborates with Word2vec and WordNet,2019,10
+10.3115/v1/d14-1181,Convolutional Neural Networks for Sentence Classification,2014,10
+10.1609/aaai.v35i15.17609,XL-WSD: An Extra-Large and Cross-Lingual Evaluation Framework for Word Sense Disambiguation,2021,10
+10.1080/01690969108406936,Contextual correlates of semantic similarity,1991,9
+10.1145/365628.365657,Contextual correlates of synonymy,1965,9
+10.1002/(sici)1097-4571(199009)41:6<391::aid-asi1>3.0.co;2-9,Indexing by latent semantic analysis,1990,9
+10.3115/v1/p15-1058,Multi-Objective Optimization for the Joint Disambiguation of Nouns and Named Entities,2015,9
+10.1162/tacl_a_00156,Large-Scale Information Extraction from Textual Definitions through Deep Syntactic and Semantic Analysis,2015,9
+10.3115/v1/p15-1072,A Unified Multilingual Semantic Representation of Concepts,2015,9
+10.1109/infrkm.2012.6204972,"Evaluating effect of context window size, stemming and stop word removal on Hindi word sense disambiguation",2012,9
+oa:W2250621296,Linking and Extending an Open Multilingual Wordnet,2013,9
+oa:W2139183784,Word Sense Disambiguation Improves Statistical Machine Translation,2007,9
+10.1023/a:1002693207386,Framework and Results for English SENSEVAL,2000,9
+oa:W2785717676,Supervised Word Sense Disambiguation with Support Vector Machines and multiple knowledge sources,2004,9
+10.1016/j.chb.2014.06.021,Word sense disambiguation using evolutionary algorithms – Application to Arabic language,2014,9
+10.3115/1220355.1220517,"PageRank on semantic networks, with application to word sense disambiguation",2004,9
+10.13140/2.1.2393.1847,Software Framework for Topic Modelling with Large Corpora,2010,9
+10.1109/bibe.2017.00-61,Knowledge-Based Biomedical Word Sense Disambiguation with Neural Concept Embeddings,2017,9
+10.48550/arxiv.1405.4053,Distributed Representations of Sentences and Documents,2014,9
+10.1162/neco.1997.9.8.1735,Long Short-Term Memory,1997,9
+10.1609/aaai.v29i1.9511,Unsupervised Word Sense Disambiguation Using Markov Random Field and Dependency Parser,2015,9
+10.63317/3dzy6ois97er,Word Sense-Aware Machine Translation: Including Senses as Contextual Features for Improved Translation Models,2016,9
+10.1142/s1793840612400090,A Hybrid Approach for Arabic Word Sense Disambiguation,2012,9
+10.24963/ijcai.2018/812,Natural Language Understanding: Instructions for (Present and Future) Use,2018,9
+10.1016/j.artint.2019.103215,Train-O-Matic: Supervised Word Sense Disambiguation with no (manual) effort,2019,9
+10.48550/arxiv.1909.08358,Using BERT for Word Sense Disambiguation,2019,9
+10.18653/v1/2020.emnlp-demos.6,Transformers: State-of-the-Art Natural Language Processing,2020,9
+10.48550/arxiv.2003.00104,AraBERT: Transformer-based Model for Arabic Language Understanding,2020,9
+10.18653/v1/2021.findings-emnlp.365,Improved Word Sense Disambiguation with Enhanced Sense Representations,2021,9
+10.12785/ijcds/100185,Word Sense Disambiguation in Hindi Language Using Score Based Modified Lesk Algorithm,2021,9
+10.1016/j.csl.2021.101337,A novel word sense disambiguation approach using WordNet knowledge graph,2022,9
+10.3115/v1/d14-1113,Efficient Non-parametric Estimation of Multiple Embeddings per Word in Vector Space,2014,8
+10.1145/1390156.1390177,A unified architecture for natural language processing: deep neural networks with multitask learning,2008,8
+oa:W1557632449,Knowledge-based WSD on specific domains: performing better than generic supervised WSD,2009,8
+10.1162/coli_a_00148,Clustering and Diversifying Web Search Results with Graph-Based Word Sense Induction,2012,8
+10.63317/36otuawjvvk5,Integrating Subject Field Codes into WordNet,2000,8
+10.1145/511446.511513,Topic-sensitive PageRank,2002,8
+10.1007/978-3-642-44949-9_23,Hindi Word Sense Disambiguation Using Semantic Relatedness Measure,2013,8
+10.1109/tkde.2003.1209005,An approach for measuring semantic similarity between words using multiple information sources,2003,8
+oa:W2185039652,Approaches for Word Sense Disambiguation - A Survey,2014,8
+10.1016/j.jbi.2017.08.001,Word embeddings and recurrent neural networks based on Long-Short Term Memory nodes in supervised biomedical word sense disambiguation,2017,8
+10.1145/860435.860466,Word sense disambiguation in information retrieval revisited,2003,8
+10.48550/arxiv.1409.3215,Sequence to Sequence Learning with Neural Networks,2014,8
+10.14569/ijacsa.2016.070451,Word Sense Disambiguation Approach for Arabic Text,2016,8
+oa:W2579149855,Word sense disambiguation for arabic text categorization.,2016,8
+10.5121/ijctcm.2015.5301,Word Sense Disambiguation: A Survey,2015,8
+10.5120/ijca2016909488,Decision Tree based Supervised Word Sense Disambiguation for Assamese,2016,8
+10.48550/arxiv.1910.03771,HuggingFace's Transformers: State-of-the-art Natural Language Processing,2019,8
+10.18653/v1/e17-2068,Bag of Tricks for Efficient Text Classification,2017,8
+oa:W6702248584,,,8
+10.1007/s10462-018-9622-6,Arabic word sense disambiguation: a review,2018,8
+10.26615/978-954-452-072-4_005,ArabGlossBERT: Fine-Tuning BERT on Context-Gloss Pairs for WSD,2021,8
+10.3115/v1/p14-1023,"Don't count, predict! A systematic comparison of context-counting vs. context-predicting semantic vectors",2014,7
+10.3115/v1/n15-1184,Retrofitting Word Vectors to Semantic Lexicons,2015,7
+10.1017/s135132490500402x,"Making fine-grained and coarse-grained sense distinctions, both manually and automatically",2006,7
+10.1162/coli.2006.32.1.13,Evaluating WordNet-based Measures of Lexical Semantic Relatedness,2006,7
+10.1007/978-1-4020-4809-8_5,Knowledge-Based Methods for WSD,2007,7
+oa:W1555805532,Using corpus statistics and WordNet relations for sense identification,1998,7
+10.1007/978-81-8489-203-1_32,An Unsupervised Approach to Hindi Word Sense Disambiguation,2009,7
+10.1007/978-3-642-27660-6_10,"A Quick Tour of Word Sense Disambiguation, Induction and Related Approaches",2012,7
+10.1613/jair.514,Semantic Similarity in a Taxonomy: An Information-Based Measure and its Application to Problems of Ambiguity in Natural Language,1999,7
+oa:W2170227202,Word sense disambiguation with spreading activation networks generated from thesauri,2007,7
+10.48550/arxiv.1502.07257,Breaking Sticks and Ambiguities with Adaptive Skip-gram,2016,7
+oa:W2578698629,Automatic construction and evaluation of a large semantically enriched wikipedia,2016,7
+oa:W2250256197,Coarse to Fine Grained Sense Disambiguation in Wikipedia,2013,7
+10.1109/access.2018.2851281,Effect of Word Sense Disambiguation on Neural Machine Translation: A Case Study in Korean,2018,7
+10.18653/v1/d15-1166,Effective Approaches to Attention-based Neural Machine Translation,2015,7
+10.48550/arxiv.1409.0473,Neural Machine Translation by Jointly Learning to Align and Translate,2014,7
+oa:W2251114756,A Semi-Supervised Method for Arabic Word Sense Disambiguation Using a Weighted Directed Graph,2013,7
+oa:W2787475999,Word Sense Disambiguation in Hindi Language Using Hyperspace Analogue to Language and Fuzzy C-Means Clustering.,2015,7
+10.18653/v1/d17-2018,SupWSD: A Flexible Toolkit for Supervised Word Sense Disambiguation,2017,7
+10.1162/tacl_a_00242,Integrating Weakly Supervised Word Sense Disambiguation into Neural Machine Translation,2018,7
+oa:W7002254874,,,7
+10.48550/arxiv.1905.00537,SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems,2019,7
+10.48550/arxiv.1906.08237,XLNet: Generalized Autoregressive Pretraining for Language Understanding,2019,7
+10.48550/arxiv.2003.10555,ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators,2020,7

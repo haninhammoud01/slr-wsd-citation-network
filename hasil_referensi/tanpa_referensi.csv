@@ -1,0 +1,134 @@
+﻿paper_id,title,year,jumlah_referensi,sumber
+,PlWordNet in word sense disambiguation,2016,0,tidak ditemukan
+10.1007/978-3-319-44748-313,Using context information for knowledge-based word sense disambiguation,2016,0,tidak ditemukan
+10.1166/jctn.2016.5649,Using exponential kernel for semi-supervised word sense disambiguation,2016,0,tidak ditemukan
+,A comparison of named-entity Disambiguation and word sense disambiguation,2016,0,tidak ditemukan
+,Detecting most frequent sense using word embeddings and BabelNet,2016,0,tidak ditemukan
+,Using distributed representations to disambiguate biomedical and clinical concepts,2016,0,tidak ditemukan
+,The role of the WordNet relations in the knowledge-basedword sense disambiguation task,2016,0,tidak ditemukan
+,Synset ranking of Hindi WordNet,2016,0,tidak ditemukan
+,Wikipedia titles as noun tag predictors,2016,0,tidak ditemukan
+,Automatic enrichment of WordNet with common-sense knowledge,2016,0,tidak ditemukan
+,A large-scale multilingual disambiguation of glosses,2016,0,tidak ditemukan
+,"WME: Sense, Polarity and Affinity based Concept Resource for Medical Events",2016,0,tidak ditemukan
+,Exploring classical and linguistically enriched knowledge-based methods for sense disambiguation of verbs in Brazilian Portuguese news texts,2017,0,tidak ditemukan
+,Word sense disambiguation for tamil language using part-of-speech and clustering technique,2017,0,tidak ditemukan
+,Semi-supervised word sense disambiguation using von neumann kernel,2017,0,tidak ditemukan
+,Distributional lesk: Effective knowledge-based word sense disambiguation,2017,0,tidak ditemukan
+,Are annotators' word-sense-disambiguation decisions affected by textual entailment between lexicon glosses?,2017,0,tidak ditemukan
+,Incorporating Knowledge Base in Unsupervised Approach of Word Sense Disambiguation of Malay Documents,2017,0,tidak ditemukan
+,Supervised word sense disambiguation for venetan: A proof-of-concept experiment,2017,0,tidak ditemukan
+,Sense embeddings in knowledge-based word sense disambiguation,2017,0,tidak ditemukan
+,Textual analysis by using knowledge-based word sense disambiguation approach,2017,0,tidak ditemukan
+,Semantic similarity based web document classification using support vector machine,2017,0,tidak ditemukan
+,Cross-lingual and supervised learning approach for Indonesian word sense disambiguation task,2018,0,tidak ditemukan
+,Leveraging gloss knowledge in neural word sense disambiguation by hierarchical co-attention,2018,0,tidak ditemukan
+,Word sense disambiguation based on word similarity calculation using word vector representation from a knowledge-based graph,2018,0,tidak ditemukan
+,Recognizing textual entailment for Arabic using semantic similarity and word sense disambiguation,2018,0,tidak ditemukan
+,Simple embedding-based word sense disambiguation,2018,0,tidak ditemukan
+,Unsupervised Korean word sense disambiguation using CoreNet,2018,0,tidak ditemukan
+,Enhancing modern supervised word sense disambiguation models by semantic lexical resources,2018,0,tidak ditemukan
+,Knowledge-based word sense disambiguation using topic models,2018,0,tidak ditemukan
+,An unsupervised word sense disambiguation system for under-resourced languages,2018,0,tidak ditemukan
+,Two knowledge-based methods for high-performance sense distribution learning,2018,0,tidak ditemukan
+,Grammatical role embeddings for enhancements of relation density in the Princeton WordNet,2018,0,tidak ditemukan
+,Distant supervision for relation extraction with multi-sense word embedding,2018,0,tidak ditemukan
+,WordNet-SHP: Towards the building of a lexical database for a Peruvian minority language,2018,0,tidak ditemukan
+,Mapping natural language labels to structured web resources,2018,0,tidak ditemukan
+,Construction of Large-scale English Verbal Multiword Expression Annotated Corpus,2018,0,tidak ditemukan
+,Skeletonscore: Guiding a semantic parser to better results by example,2018,0,tidak ditemukan
+,Multilingual wordnet sense ranking using nearest context,2018,0,tidak ditemukan
+,Design and development of a knowledge-based approach for word sense disambiguation by using wordnet for Hindi,2019,0,tidak ditemukan
+,Sentiment analysis on Naija-tweets,2019,0,tidak ditemukan
+10.3233/faia200359,Leveraging human prior knowledge to learn sense representations,2020,0,tidak ditemukan
+,Adapted lesk algorithm based word sense disambiguation using the context information,2020,0,tidak ditemukan
+,Adapting BERT for word sense disambiguation with gloss selection objective and example sentences,2020,0,tidak ditemukan
+,Exploring the limits of word sense disambiguation for Russian using automatically labelled collections,2020,0,tidak ditemukan
+,Comparison of genres in word sense disambiguation using automatically generated text collections,2020,0,tidak ditemukan
+,Personalized PageRank with syntagmatic information for multilingual word sense disambiguation,2020,0,tidak ditemukan
+,Semi-supervised Word Sense Disambiguation Using Example Similarity Graph,2020,0,tidak ditemukan
+,Does BERT make any sense? Interpretable word sense disambiguation with contextualized embeddings,2020,0,tidak ditemukan
+,Sense vocabulary compression through the semantic knowledge of wordNet for neural word sense disambiguation,2020,0,tidak ditemukan
+,PoKED: A semi-supervised system for word sense disambiguation,2020,0,tidak ditemukan
+,Try to Substitute: An Unsupervised Chinese Word Sense Disambiguation Method Based on HowNet,2020,0,tidak ditemukan
+,Word sense disambiguation for 158 languages using word embeddings only,2020,0,tidak ditemukan
+,Learning sense representation fromword representation for unsupervised word sense disambiguation (student abstract),2020,0,tidak ditemukan
+,MuLaN: Multilingual label propagation for word sense disambiguation,2020,0,tidak ditemukan
+,Estimating senses with sets of lexically related words for Polish word sense disambiguation,2020,0,tidak ditemukan
+,SENSEMBERT: Context-enhanced sense embeddings for multilingual word sense disambiguation,2020,0,tidak ditemukan
+,One classifier for all ambiguous words: Overcoming data sparsity by utilizing sense correlations across words,2020,0,tidak ditemukan
+10.1504/ijaip.2020.108759,Scalable information retrieval system in semantic web by query expansion and ontological-based LSA ranking similarity measurement,2020,0,tidak ditemukan
+,With more contexts comes better performance: Contextualized sense embeddings for all-round word sense disambiguation,2020,0,tidak ditemukan
+,Making fast graph-based algorithms with graph metric embeddings,2020,0,tidak ditemukan
+,Generationary or: “How we went beyond word sense inventories and learned to gloss”,2020,0,tidak ditemukan
+10.3906/elk-1901-140,An index-based joint multilingual/cross-lingual text categorization using topic expansion via BabelNet,2020,0,tidak ditemukan
+,SenseBERT: Driving some sense into BERT,2020,0,tidak ditemukan
+,From Sense to Action: A Word-Action Disambiguation Task in NLP,2020,0,tidak ditemukan
+,The STEM-ECR dataset: Grounding scientific entity references in STEM scholarly content to authoritative encyclopedic and lexicographic sources,2020,0,tidak ditemukan
+,FlauBERT: Unsupervised language model pre-training for French,2020,0,tidak ditemukan
+,Improved Clinical Abbreviation Expansion via Non-Sense-Based Approaches,2020,0,tidak ditemukan
+,EViLBERT: Learning task-agnostic multimodal sense embeddings,2020,0,tidak ditemukan
+,Exemplar guided active learning,2020,0,tidak ditemukan
+,Always Keep your Target in Mind: Studying Semantics and Improving Performance of Neural Lexical Substitution,2020,0,tidak ditemukan
+10.1162/coli_a_00417,Abstractive Text Summarization: Enhancing Sequence-to-Sequence Models Using Word Sense Disambiguation and Semantic Content Generalization,2021,0,tidak ditemukan
+10.19884/j.1672-5220.202012114,Word Sense Disambiguation Model with a Cache-Like Memory Module,2021,0,tidak ditemukan
+,"What do you mean, doctor? A knowledge-based approach for word sense disambiguation of medical terminology",2021,0,tidak ditemukan
+10.1504/ijie.2021.112320,Word sense disambiguation in Tamil using indo-wordnet and cross-language semantic similarity,2021,0,tidak ditemukan
+,"Supervised Word Sense Disambiguation on Taiwan Hakka Polysemy with Neural Network Models: A Case Study of BUN, TUNG and LAU",2021,0,tidak ditemukan
+,Persian SemCor: A bag of words sense annotated corpus for the Persian language,2021,0,tidak ditemukan
+10.28995/20757182202120578-586,Zeroshot Crosslingual Transfer of a Gloss Language Model for Semantic Change Detection,2021,0,tidak ditemukan
+,The Quality of Lexical Semantic Resources: A Survey,2021,0,tidak ditemukan
+,Learning Sense-Specific Static Embeddings using Contextualised Word Embeddings as a Proxy,2021,0,tidak ditemukan
+,ContextBERT: Contextual graph representation learning in text disambiguation,2021,0,tidak ditemukan
+,CAN A FRUIT FLY LEARN WORD EMBEDDINGS?,2021,0,tidak ditemukan
+,BERT Has Uncommon Sense: Similarity Ranking for Word Sense BERTology,2021,0,tidak ditemukan
+,Word Sense Disambiguation: A Supervised Semantic Similarity based Complex Network Approach,2022,0,tidak ditemukan
+,GPT-2 Contextual Data Augmentation for Word Sense Disambiguation,2022,0,tidak ditemukan
+,HindiWSD: A Package for Word Sense Disambiguation in Hinglish & Hindi,2022,0,tidak ditemukan
+,Word Sense Disambiguation of Corpus of Historical Japanese Using Japanese BERT Trained with Contemporary Texts,2022,0,tidak ditemukan
+10.5220/0011527600003318,Comparative Analysis of Recurrent Neural Network Architectures for Arabic Word Sense Disambiguation,2022,0,tidak ditemukan
+,Word Sense Disambiguation of French Lexicographical Examples Using Lexical Networks,2022,0,tidak ditemukan
+,Effectiveness Analysis of Word Sense Disambiguation Using Examples of Word Senses from WordNet,2022,0,tidak ditemukan
+,UAlberta at LSCDiscovery: Lexical Semantic Change Detection via Word Sense Disambiguation,2022,0,tidak ditemukan
+,Potential Idiomatic Expression (PIE)-English: Corpus for Classes of Idioms,2022,0,tidak ditemukan
+,Towards Multi-Sense Cross-Lingual Alignment of Contextual Embeddings,2022,0,tidak ditemukan
+,Data Expansion Using WordNet-based Semantic Expansion and Word Disambiguation for Cyberbullying Detection,2022,0,tidak ditemukan
+,Word Sense Disambiguation Based on Iterative Activation Spreading with Contextual Embeddings for Sense Matching,2023,0,tidak ditemukan
+10.13053/cys-27-2-4281,Evaluation of Stacked Embeddings for Arabic Word Sense Disambiguation,2023,0,tidak ditemukan
+,All-Words Word Sense Disambiguation for Historical Japanese,2023,0,tidak ditemukan
+,WordNet-based Data Augmentation for Hybrid WSD Models,2023,0,tidak ditemukan
+,What do Language Models know about word senses? Zero-Shot WSD with Language Models and Domain Inventories,2023,0,tidak ditemukan
+10.5220/0011624800003393,SiameseBERT: A Bert-Based Siamese Network Enhanced with a Soft Attention Mechanism for Arabic Semantic Textual Similarity,2023,0,tidak ditemukan
+10.47974/jim-1675,Word sense disambiguation: Mathematical modelling of adaptive word embedding technique for word vector,2023,0,tidak ditemukan
+10.18280/isi.290603,An Innovative Taxonomy-Driven Approach for Word Sense Disambiguation Using Conceptual Relatedness,2024,0,tidak ditemukan
+,Leveraging Contextual Factors for Word Sense Disambiguation in Hindi Language,2024,0,tidak ditemukan
+,Language Pivoting from Parallel Corpora for Word Sense Disambiguation of Historical Languages: a Case Study on Latin,2024,0,tidak ditemukan
+,A Word Sense Disambiguation Method Based on Multiple Sense Graph,2024,0,tidak ditemukan
+,KSAA-CAD Shared Task: Contemporary Arabic Dictionary for Reverse Dictionary and Word Sense Disambiguation,2024,0,tidak ditemukan
+10.1049/icp.2024.3984,WSD TASK BASED ON CHINESE BERT MODEL,2024,0,tidak ditemukan
+,Analysis of cross-linguality of XL-WSD dataset: A comparative study of Japanese and Dutch,2024,0,tidak ditemukan
+,Strengthening the WiC: New polysemy dataset in Hindi and lack of cross lingual transfer,2024,0,tidak ditemukan
+,ASOS at KSAA-CAD 2024: One Embedding is All You Need for Your Dictionary,2024,0,tidak ditemukan
+,Similarity-Based Cluster Merging for Semantic Change Modeling,2024,0,tidak ditemukan
+,CWTM: Leveraging Contextualized Word Embeddings from BERT for Neural Topic Modeling,2024,0,tidak ditemukan
+,Detection of Polysemy and Ambiguity in Japanese Adjectives Using Corpora,2024,0,tidak ditemukan
+,Enhancing Translation Quality by Leveraging Semantic Diversity in Multimodal Machine Translation,2024,0,tidak ditemukan
+,Applying Transfer Learning to German Metaphor Prediction,2024,0,tidak ditemukan
+10.5281/zenodo.17387818,Artificial Intelligence–Driven Knowledge Management in Academic Libraries: A Framework for Enhancing Information Retrieval Efficiency and User-Centred Service Delivery,2025,0,tidak ditemukan
+10.3233/shti251228,Abbreviation Expansion Using a Single Word as Context,2025,0,tidak ditemukan
+,"A Survey of Word Sense Disambiguation: Applications, Approaches and Future Directions",2025,0,tidak ditemukan
+,Word Sense Disambiguation in the Uzbek Language,2025,0,tidak ditemukan
+10.1049/icp.2025.1554,Comprehensive Analysis for Assessing the Effectiveness in the Implementation of Word Sense Disambiguation in the Gujarati Language,2025,0,tidak ditemukan
+10.13053/cys-29-3-5920,"Little Wins: Collecting, Preparing and Publishing Resources for Assamese Word Sense Disambiguation",2025,0,tidak ditemukan
+10.12785/ijcds/1571048639,Word Sense Disambiguation Task For Bodo Language Using Attention Based Deep CNN Architecture,2025,0,tidak ditemukan
+,The Meaning of Beatus: Disambiguating Latin with Contemporary AI Models,2025,0,tidak ditemukan
+10.5281/zenodo.11425252,ENHANCING A CONTEXT-BASED SUPERVISED MACHINE LEARNING MODEL FOR ACCURATE DISAMBIGUATION OF ENGLISH POLYSEMOUS WORD SENSES,2025,0,tidak ditemukan
+10.7716/aem.v15i3.3540,Use BiLSTM with Attention Mechanism to Optimize the Accuracy of Word Meaning Correspondence in Technical Texts,2026,0,tidak ditemukan
+10.5281/zenodo.20497394,A MEDOID-BASED SEMI-SUPERVISED CLUSTERING APPROACH FOR WORD SENSE DISAMBIGUATION IN TELUGU,2026,0,tidak ditemukan
+,Arabic Word Sense Disambiguation: A Comprehensive Review of Techniques and Applications,2026,0,tidak ditemukan
+,Contextual Embedding for Word Sense Disambiguation,2026,0,tidak ditemukan
+10.18280/isi.310511,Knowledge-Enriched SBERT Re-Ranking for Dialectal French Word Sense Disambiguation,2026,0,tidak ditemukan
+,Advancing Lexical Semantics Analysis Using Deep Learning Models for Contemporary English Language Evolution,2026,0,tidak ditemukan
+,A CNN-Based Hybrid Approach for Semantic Textual Similarity in Kannada–English Language Pair,2026,0,tidak ditemukan
+,Smart Water Automation System,2026,0,tidak ditemukan
+,NEUROSYMBOLIC-HOMONYMSENSENET: INTEGRATING KNOWLEDGE GRAPH REASONING AND DYNAMIC SENSE MEMORY FOR EXPLAINABLE SEMANTIC REPRESENTATION LEARNING,2026,0,tidak ditemukan

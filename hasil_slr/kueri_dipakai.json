@@ -1,0 +1,16 @@
+{
+  "tahun_mulai": 2016,
+  "tahun_akhir": 2026,
+  "scopus": "TITLE-ABS-KEY((\"word sense disambiguation\" OR \"WSD\" OR \"sense disambiguation\" OR \"Lesk algorithm\" OR \"simplified Lesk\") AND (\"Indonesian\" OR \"Bahasa Indonesia\" OR \"KBBI\" OR \"low-resource language\" OR \"knowledge-based\" OR \"gloss\" OR \"dictionary-based\" OR \"BERT\" OR \"sentence embedding\" OR \"semantic similarity\" OR \"automatic essay scoring\" OR \"short answer grading\")) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",
+  "wos": "TS=(\"word sense disambiguation\" OR WSD OR \"sense disambiguation\" OR \"word sense\" OR polysemy) AND TS=(Lesk OR \"simplified Lesk\" OR \"gloss overlap\" OR \"knowledge-based\" OR \"dictionary-based\" OR unsupervised) AND TS=(Indonesian OR \"Bahasa Indonesia\" OR KBBI OR \"Indonesian WordNet\" OR \"low-resource language\") AND TS=(BERT OR IndoBERT OR \"Sentence-BERT\" OR \"sentence embedding\" OR \"semantic similarity\" OR \"word embedding\") AND TS=(\"automatic essay scoring\" OR \"automated essay scoring\" OR \"short answer grading\" OR \"automatic grading\" OR accuracy OR McNemar)",
+  "sciencedirect": [
+    {
+      "title": "\"word sense disambiguation\" OR \"sense disambiguation\" OR \"Lesk\" OR \"word sense\"",
+      "qs": "(\"Indonesian\" OR \"Bahasa Indonesia\" OR \"KBBI\" OR \"low-resource language\") AND (\"automatic essay scoring\" OR \"short answer grading\" OR \"semantic similarity\")"
+    },
+    {
+      "title": "\"automatic essay scoring\" OR \"automated essay scoring\" OR \"short answer grading\"",
+      "qs": "(\"word sense disambiguation\" OR \"Lesk\" OR \"WSD\") AND (\"Indonesian\" OR \"KBBI\") AND (\"BERT\" OR \"sentence embedding\" OR \"semantic similarity\")"
+    }
+  ]
+}

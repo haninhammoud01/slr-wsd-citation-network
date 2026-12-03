@@ -1,0 +1,967 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d3" for="node" attr.name="size" attr.type="long" />
+  <key id="d2" for="node" attr.name="year" attr.type="string" />
+  <key id="d1" for="node" attr.name="title" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="10.1007/3-540-45715-1_11">
+      <data key="d0">An Adapted Lesk Algorithm for Word Se…</data>
+      <data key="d1">An Adapted Lesk Algorithm for Word Sense Disambiguation Using WordNet</data>
+      <data key="d2">2002</data>
+      <data key="d3">54</data>
+    </node>
+    <node id="10.1145/1459352.1459355">
+      <data key="d0">Word sense disambiguation: A survey</data>
+      <data key="d1">Word sense disambiguation: A survey</data>
+      <data key="d2">2009</data>
+      <data key="d3">138</data>
+    </node>
+    <node id="10.1016/j.artint.2012.07.001">
+      <data key="d0">BabelNet: The automatic construction,…</data>
+      <data key="d1">BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network</data>
+      <data key="d2">2012</data>
+      <data key="d3">53</data>
+    </node>
+    <node id="10.1162/tacl_a_00179">
+      <data key="d0">Entity Linking meets Word Sense Disam…</data>
+      <data key="d1">Entity Linking meets Word Sense Disambiguation: a Unified Approach</data>
+      <data key="d2">2014</data>
+      <data key="d3">48</data>
+    </node>
+    <node id="10.18653/v1/s15-2049">
+      <data key="d0">SemEval-2015 Task 13: Multilingual Al…</data>
+      <data key="d1">SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking</data>
+      <data key="d2">2015</data>
+      <data key="d3">50</data>
+    </node>
+    <node id="10.3115/1075671.1075742">
+      <data key="d0">A semantic concordance</data>
+      <data key="d1">A semantic concordance</data>
+      <data key="d2">1993</data>
+      <data key="d3">40</data>
+    </node>
+    <node id="10.3115/1609067.1609070">
+      <data key="d0">Personalizing PageRank for word sense…</data>
+      <data key="d1">Personalizing PageRank for word sense disambiguation</data>
+      <data key="d2">2009</data>
+      <data key="d3">34</data>
+    </node>
+    <node id="10.3115/1621474.1621490">
+      <data key="d0">SemEval-2007 task 17: English lexical…</data>
+      <data key="d1">SemEval-2007 task 17: English lexical sample, SRL and all words</data>
+      <data key="d2">2007</data>
+      <data key="d3">47</data>
+    </node>
+    <node id="oa:W2101293500">
+      <data key="d0">It Makes Sense: A Wide-Coverage Word …</data>
+      <data key="d1">It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text</data>
+      <data key="d2">2010</data>
+      <data key="d3">50</data>
+    </node>
+    <node id="oa:W2251529656">
+      <data key="d0">SemEval-2013 Task 12: Multilingual Wo…</data>
+      <data key="d1">SemEval-2013 Task 12: Multilingual Word Sense Disambiguation</data>
+      <data key="d2">2013</data>
+      <data key="d3">44</data>
+    </node>
+    <node id="10.1109/icsc.2007.87">
+      <data key="d0">Unsupervised Graph-basedWord Sense Di…</data>
+      <data key="d1">Unsupervised Graph-basedWord Sense Disambiguation Using Measures of Word Semantic Similarity</data>
+      <data key="d2">2007</data>
+      <data key="d3">24</data>
+    </node>
+    <node id="10.48550/arxiv.1301.3781">
+      <data key="d0">Efficient Estimation of Word Represen…</data>
+      <data key="d1">Efficient Estimation of Word Representations in Vector Space</data>
+      <data key="d2">2013</data>
+      <data key="d3">56</data>
+    </node>
+    <node id="10.3115/v1/d14-1110">
+      <data key="d0">A Unified Model for Word Sense Repres…</data>
+      <data key="d1">A Unified Model for Word Sense Representation and Disambiguation</data>
+      <data key="d2">2014</data>
+      <data key="d3">22</data>
+    </node>
+    <node id="10.1145/318723.318728">
+      <data key="d0">Automatic sense disambiguation using …</data>
+      <data key="d1">Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone</data>
+      <data key="d2">1986</data>
+      <data key="d3">96</data>
+    </node>
+    <node id="10.1109/tpami.2009.36">
+      <data key="d0">An Experimental Study of Graph Connec…</data>
+      <data key="d1">An Experimental Study of Graph Connectivity for Unsupervised Word Sense Disambiguation</data>
+      <data key="d2">2009</data>
+      <data key="d3">25</data>
+    </node>
+    <node id="10.1145/219717.219748">
+      <data key="d0">WordNet: a lexical database for Engli…</data>
+      <data key="d1">WordNet: a lexical database for English</data>
+      <data key="d2">1995</data>
+      <data key="d3">88</data>
+    </node>
+    <node id="10.1162/coli_a_00164">
+      <data key="d0">Random Walks for Knowledge-Based Word…</data>
+      <data key="d1">Random Walks for Knowledge-Based Word Sense Disambiguation</data>
+      <data key="d2">2013</data>
+      <data key="d3">57</data>
+    </node>
+    <node id="10.7551/mitpress/7287.001.0001">
+      <data key="d0">WordNet: An Electronic Lexical Databa…</data>
+      <data key="d1">WordNet: An Electronic Lexical Database</data>
+      <data key="d2">1998</data>
+      <data key="d3">33</data>
+    </node>
+    <node id="oa:W135437175">
+      <data key="d0">The English all-words task</data>
+      <data key="d1">The English all-words task</data>
+      <data key="d2">2004</data>
+      <data key="d3">38</data>
+    </node>
+    <node id="oa:W1510514866">
+      <data key="d0">English Tasks: All-Words and Verb Lex…</data>
+      <data key="d1">English Tasks: All-Words and Verb Lexical Sample</data>
+      <data key="d2">2001</data>
+      <data key="d3">20</data>
+    </node>
+    <node id="oa:W2127128140">
+      <data key="d0">Extended gloss overlaps as a measure …</data>
+      <data key="d1">Extended gloss overlaps as a measure of semantic relatedness</data>
+      <data key="d2">2003</data>
+      <data key="d3">33</data>
+    </node>
+    <node id="10.3115/v1/d14-1162">
+      <data key="d0">Glove: Global Vectors for Word Repres…</data>
+      <data key="d1">Glove: Global Vectors for Word Representation</data>
+      <data key="d2">2014</data>
+      <data key="d3">51</data>
+    </node>
+    <node id="oa:W2251322122">
+      <data key="d0">An Enhanced Lesk Word Sense Disambigu…</data>
+      <data key="d1">An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model</data>
+      <data key="d2">2014</data>
+      <data key="d3">46</data>
+    </node>
+    <node id="10.18653/v1/p16-1085">
+      <data key="d0">Embeddings for Word Sense Disambiguat…</data>
+      <data key="d1">Embeddings for Word Sense Disambiguation: An Evaluation Study</data>
+      <data key="d2">2016</data>
+      <data key="d3">44</data>
+    </node>
+    <node id="10.48550/arxiv.1310.4546">
+      <data key="d0">Distributed Representations of Words …</data>
+      <data key="d1">Distributed Representations of Words and Phrases and their Compositionality</data>
+      <data key="d2">2013</data>
+      <data key="d3">37</data>
+    </node>
+    <node id="oa:W2148125485">
+      <data key="d0">Word Sense Disambiguation Improves In…</data>
+      <data key="d1">Word Sense Disambiguation Improves Information Retrieval</data>
+      <data key="d2">2012</data>
+      <data key="d3">20</data>
+    </node>
+    <node id="10.3115/1075812.1075866">
+      <data key="d0">Using a semantic concordance for sens…</data>
+      <data key="d1">Using a semantic concordance for sense identification</data>
+      <data key="d2">1994</data>
+      <data key="d3">22</data>
+    </node>
+    <node id="10.48550/arxiv.1606.03568">
+      <data key="d0">Word Sense Disambiguation using a Bid…</data>
+      <data key="d1">Word Sense Disambiguation using a Bidirectional LSTM</data>
+      <data key="d2">2016</data>
+      <data key="d3">23</data>
+    </node>
+    <node id="10.18653/v1/k16-1006">
+      <data key="d0">context2vec: Learning Generic Context…</data>
+      <data key="d1">context2vec: Learning Generic Context Embedding with Bidirectional LSTM</data>
+      <data key="d2">2016</data>
+      <data key="d3">24</data>
+    </node>
+    <node id="10.18653/v1/e17-1010">
+      <data key="d0">Word Sense Disambiguation: A Unified …</data>
+      <data key="d1">Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison</data>
+      <data key="d2">2017</data>
+      <data key="d3">75</data>
+    </node>
+    <node id="10.18653/v1/d17-1120">
+      <data key="d0">Neural Sequence Learning Models for W…</data>
+      <data key="d1">Neural Sequence Learning Models for Word Sense Disambiguation</data>
+      <data key="d2">2017</data>
+      <data key="d3">46</data>
+    </node>
+    <node id="10.18653/v1/n18-1202">
+      <data key="d0">Deep Contextualized Word Representati…</data>
+      <data key="d1">Deep Contextualized Word Representations</data>
+      <data key="d2">2018</data>
+      <data key="d3">41</data>
+    </node>
+    <node id="10.18653/v1/p18-1230">
+      <data key="d0">Incorporating Glosses into Neural Wor…</data>
+      <data key="d1">Incorporating Glosses into Neural Word Sense Disambiguation</data>
+      <data key="d2">2018</data>
+      <data key="d3">33</data>
+    </node>
+    <node id="10.18653/v1/d18-1170">
+      <data key="d0">Leveraging Gloss Knowledge in Neural …</data>
+      <data key="d1">Leveraging Gloss Knowledge in Neural Word Sense Disambiguation by Hierarchical Co-Attention</data>
+      <data key="d2">2018</data>
+      <data key="d3">20</data>
+    </node>
+    <node id="10.1609/aaai.v32i1.12027">
+      <data key="d0">Knowledge-based Word Sense Disambigua…</data>
+      <data key="d1">Knowledge-based Word Sense Disambiguation using Topic Models</data>
+      <data key="d2">2018</data>
+      <data key="d3">23</data>
+    </node>
+    <node id="10.18653/v1/n19-1423">
+      <data key="d0">BERT: Pre-training of Deep Bidirectio…</data>
+      <data key="d1">BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</data>
+      <data key="d2">2019</data>
+      <data key="d3">79</data>
+    </node>
+    <node id="10.48550/arxiv.1907.11692">
+      <data key="d0">RoBERTa: A Robustly Optimized BERT Pr…</data>
+      <data key="d1">RoBERTa: A Robustly Optimized BERT Pretraining Approach</data>
+      <data key="d2">2019</data>
+      <data key="d3">38</data>
+    </node>
+    <node id="10.18653/v1/d19-1355">
+      <data key="d0">GlossBERT: BERT for Word Sense Disamb…</data>
+      <data key="d1">GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge</data>
+      <data key="d2">2019</data>
+      <data key="d3">62</data>
+    </node>
+    <node id="10.18653/v1/2019.gwc-1.14">
+      <data key="d0">Sense Vocabulary Compression through …</data>
+      <data key="d1">Sense Vocabulary Compression through the Semantic Knowledge of WordNet for Neural Word Sense Disambiguation</data>
+      <data key="d2">2019</data>
+      <data key="d3">21</data>
+    </node>
+    <node id="10.18653/v1/p19-1569">
+      <data key="d0">Language Modelling Makes Sense: Propa…</data>
+      <data key="d1">Language Modelling Makes Sense: Propagating Representations through WordNet for Full-Coverage Word Sense Disambiguation</data>
+      <data key="d2">2019</data>
+      <data key="d3">25</data>
+    </node>
+    <node id="10.18653/v1/p19-1568">
+      <data key="d0">Zero-shot Word Sense Disambiguation u…</data>
+      <data key="d1">Zero-shot Word Sense Disambiguation using Sense Definition Embeddings</data>
+      <data key="d2">2019</data>
+      <data key="d3">25</data>
+    </node>
+    <node id="10.18653/v1/d19-1533">
+      <data key="d0">Improved Word Sense Disambiguation Us…</data>
+      <data key="d1">Improved Word Sense Disambiguation Using Pre-Trained Contextualized Word Representations</data>
+      <data key="d2">2019</data>
+      <data key="d3">23</data>
+    </node>
+    <node id="10.1609/aaai.v34i05.6402">
+      <data key="d0">SensEmBERT: Context-Enhanced Sense Em…</data>
+      <data key="d1">SensEmBERT: Context-Enhanced Sense Embeddings for Multilingual Word Sense Disambiguation</data>
+      <data key="d2">2020</data>
+      <data key="d3">28</data>
+    </node>
+    <node id="10.18653/v1/2020.acl-main.255">
+      <data key="d0">Breaking Through the 80% Glass Ceilin…</data>
+      <data key="d1">Breaking Through the 80% Glass Ceiling: Raising the State of the Art in Word Sense Disambiguation by Incorporating Knowledge Graph Information</data>
+      <data key="d2">2020</data>
+      <data key="d3">32</data>
+    </node>
+    <node id="10.18653/v1/2020.acl-main.95">
+      <data key="d0">Moving Down the Long Tail of Word Sen…</data>
+      <data key="d1">Moving Down the Long Tail of Word Sense Disambiguation with Gloss Informed Bi-encoders</data>
+      <data key="d2">2020</data>
+      <data key="d3">40</data>
+    </node>
+    <node id="10.24963/ijcai.2021/593">
+      <data key="d0">Recent Trends in Word Sense Disambigu…</data>
+      <data key="d1">Recent Trends in Word Sense Disambiguation: A Survey</data>
+      <data key="d2">2021</data>
+      <data key="d3">34</data>
+    </node>
+    <edge source="10.1007/3-540-45715-1_11" target="10.1145/1459352.1459355">
+      <data key="d4">30</data>
+    </edge>
+    <edge source="10.1007/3-540-45715-1_11" target="10.1145/219717.219748">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.1007/3-540-45715-1_11" target="10.1145/318723.318728">
+      <data key="d4">35</data>
+    </edge>
+    <edge source="10.1007/3-540-45715-1_11" target="10.18653/v1/e17-1010">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.1016/j.artint.2012.07.001">
+      <data key="d4">30</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.1109/icsc.2007.87">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.1162/tacl_a_00179">
+      <data key="d4">31</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.18653/v1/s15-2049">
+      <data key="d4">30</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.3115/1075671.1075742">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.3115/1609067.1609070">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.3115/1621474.1621490">
+      <data key="d4">29</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.48550/arxiv.1301.3781">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="oa:W2101293500">
+      <data key="d4">31</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="oa:W2251529656">
+      <data key="d4">26</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.1145/219717.219748">
+      <data key="d4">38</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.1145/318723.318728">
+      <data key="d4">54</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.1162/coli_a_00164">
+      <data key="d4">32</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.7551/mitpress/7287.001.0001">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="oa:W135437175">
+      <data key="d4">22</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="oa:W2127128140">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="oa:W2251322122">
+      <data key="d4">27</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.18653/v1/p16-1085">
+      <data key="d4">27</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="oa:W2148125485">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.18653/v1/e17-1010">
+      <data key="d4">44</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.3115/v1/d14-1162">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.18653/v1/d17-1120">
+      <data key="d4">25</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.18653/v1/n18-1202">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.18653/v1/p18-1230">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.18653/v1/d19-1355">
+      <data key="d4">27</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.18653/v1/n19-1423">
+      <data key="d4">33</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.1609/aaai.v32i1.12027">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.1609/aaai.v34i05.6402">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.18653/v1/2020.acl-main.95">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.1145/1459352.1459355" target="10.24963/ijcai.2021/593">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="10.1162/tacl_a_00179">
+      <data key="d4">25</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="10.18653/v1/s15-2049">
+      <data key="d4">26</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="10.3115/1075671.1075742">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="10.3115/1609067.1609070">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="10.3115/1621474.1621490">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="oa:W2101293500">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="oa:W2251529656">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="10.1145/219717.219748">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="oa:W2251322122">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="10.1145/318723.318728">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="oa:W135437175">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="10.1162/coli_a_00164">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="10.18653/v1/p16-1085">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="10.18653/v1/e17-1010">
+      <data key="d4">30</data>
+    </edge>
+    <edge source="10.1016/j.artint.2012.07.001" target="10.18653/v1/d17-1120">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="10.18653/v1/s15-2049">
+      <data key="d4">26</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="10.3115/1075671.1075742">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="10.3115/1609067.1609070">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="10.3115/1621474.1621490">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="oa:W2101293500">
+      <data key="d4">27</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="oa:W2251529656">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="10.1162/coli_a_00164">
+      <data key="d4">31</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="10.1145/219717.219748">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="10.1145/318723.318728">
+      <data key="d4">26</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="oa:W135437175">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="10.18653/v1/p16-1085">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="10.48550/arxiv.1606.03568">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="oa:W2251322122">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="10.18653/v1/e17-1010">
+      <data key="d4">33</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="10.18653/v1/d17-1120">
+      <data key="d4">27</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="10.18653/v1/p18-1230">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.1162/tacl_a_00179" target="10.18653/v1/d19-1355">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="10.3115/1075671.1075742">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="10.3115/1621474.1621490">
+      <data key="d4">39</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="oa:W2101293500">
+      <data key="d4">26</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="oa:W2251529656">
+      <data key="d4">38</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="10.1145/318723.318728">
+      <data key="d4">26</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="oa:W2251322122">
+      <data key="d4">22</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="10.1145/219717.219748">
+      <data key="d4">25</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="10.1162/coli_a_00164">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="oa:W135437175">
+      <data key="d4">34</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="10.18653/v1/p16-1085">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="10.18653/v1/e17-1010">
+      <data key="d4">36</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="10.18653/v1/d17-1120">
+      <data key="d4">27</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="10.18653/v1/p18-1230">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="10.18653/v1/d19-1355">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.18653/v1/s15-2049" target="10.18653/v1/n19-1423">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.3115/1075671.1075742" target="10.3115/1621474.1621490">
+      <data key="d4">25</data>
+    </edge>
+    <edge source="10.3115/1075671.1075742" target="oa:W2251529656">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="10.3115/1075671.1075742" target="oa:W135437175">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.3115/1075671.1075742" target="10.1145/318723.318728">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.3115/1075671.1075742" target="10.18653/v1/e17-1010">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="10.3115/1075671.1075742" target="10.18653/v1/n19-1423">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.3115/1609067.1609070" target="10.1145/318723.318728">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="10.3115/1609067.1609070" target="10.1162/coli_a_00164">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="10.3115/1609067.1609070" target="10.18653/v1/e17-1010">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.3115/1621474.1621490" target="oa:W2101293500">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="10.3115/1621474.1621490" target="oa:W2251529656">
+      <data key="d4">36</data>
+    </edge>
+    <edge source="10.3115/1621474.1621490" target="10.1145/318723.318728">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="10.3115/1621474.1621490" target="oa:W2251322122">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.3115/1621474.1621490" target="10.1145/219717.219748">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="10.3115/1621474.1621490" target="10.1162/coli_a_00164">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="10.3115/1621474.1621490" target="oa:W135437175">
+      <data key="d4">32</data>
+    </edge>
+    <edge source="10.3115/1621474.1621490" target="10.18653/v1/p16-1085">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.3115/1621474.1621490" target="10.18653/v1/e17-1010">
+      <data key="d4">34</data>
+    </edge>
+    <edge source="10.3115/1621474.1621490" target="10.18653/v1/d17-1120">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="10.3115/1621474.1621490" target="10.18653/v1/p18-1230">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.3115/1621474.1621490" target="10.18653/v1/d19-1355">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.3115/1621474.1621490" target="10.18653/v1/n19-1423">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="oa:W2101293500" target="oa:W2251529656">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="oa:W2101293500" target="10.1145/318723.318728">
+      <data key="d4">26</data>
+    </edge>
+    <edge source="oa:W2101293500" target="10.1162/coli_a_00164">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="oa:W2101293500" target="10.1145/219717.219748">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="oa:W2101293500" target="oa:W135437175">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="oa:W2101293500" target="10.18653/v1/p16-1085">
+      <data key="d4">27</data>
+    </edge>
+    <edge source="oa:W2101293500" target="10.18653/v1/k16-1006">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="oa:W2101293500" target="10.3115/1075812.1075866">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="oa:W2101293500" target="oa:W2251322122">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="oa:W2101293500" target="10.18653/v1/e17-1010">
+      <data key="d4">27</data>
+    </edge>
+    <edge source="oa:W2101293500" target="10.18653/v1/d17-1120">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="oa:W2101293500" target="10.18653/v1/p18-1230">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="oa:W2251529656" target="10.1162/coli_a_00164">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="oa:W2251529656" target="10.1145/219717.219748">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="oa:W2251529656" target="10.1145/318723.318728">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="oa:W2251529656" target="oa:W135437175">
+      <data key="d4">31</data>
+    </edge>
+    <edge source="oa:W2251529656" target="10.18653/v1/p16-1085">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="oa:W2251529656" target="oa:W2251322122">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="oa:W2251529656" target="10.18653/v1/e17-1010">
+      <data key="d4">35</data>
+    </edge>
+    <edge source="oa:W2251529656" target="10.18653/v1/d17-1120">
+      <data key="d4">22</data>
+    </edge>
+    <edge source="oa:W2251529656" target="10.18653/v1/p18-1230">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="oa:W2251529656" target="10.18653/v1/d19-1355">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="oa:W2251529656" target="10.18653/v1/n19-1423">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.1109/icsc.2007.87" target="10.1145/318723.318728">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.48550/arxiv.1301.3781" target="10.3115/v1/d14-1110">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.48550/arxiv.1301.3781" target="10.1145/219717.219748">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.48550/arxiv.1301.3781" target="10.3115/v1/d14-1162">
+      <data key="d4">30</data>
+    </edge>
+    <edge source="10.48550/arxiv.1301.3781" target="10.18653/v1/p16-1085">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.48550/arxiv.1301.3781" target="10.1145/318723.318728">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.48550/arxiv.1301.3781" target="10.18653/v1/e17-1010">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.48550/arxiv.1301.3781" target="10.18653/v1/n18-1202">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.48550/arxiv.1301.3781" target="10.18653/v1/n19-1423">
+      <data key="d4">22</data>
+    </edge>
+    <edge source="10.1145/318723.318728" target="10.1145/219717.219748">
+      <data key="d4">39</data>
+    </edge>
+    <edge source="10.1145/318723.318728" target="10.1162/coli_a_00164">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="10.1145/318723.318728" target="10.7551/mitpress/7287.001.0001">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.1145/318723.318728" target="oa:W135437175">
+      <data key="d4">22</data>
+    </edge>
+    <edge source="10.1145/318723.318728" target="oa:W2127128140">
+      <data key="d4">26</data>
+    </edge>
+    <edge source="10.1145/318723.318728" target="oa:W2251322122">
+      <data key="d4">32</data>
+    </edge>
+    <edge source="10.1145/318723.318728" target="10.18653/v1/p16-1085">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="10.1145/318723.318728" target="10.18653/v1/d17-1120">
+      <data key="d4">25</data>
+    </edge>
+    <edge source="10.1145/318723.318728" target="10.18653/v1/e17-1010">
+      <data key="d4">32</data>
+    </edge>
+    <edge source="10.1145/318723.318728" target="10.18653/v1/p18-1230">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="10.1145/318723.318728" target="10.18653/v1/n19-1423">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.1145/318723.318728" target="10.18653/v1/d19-1355">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="10.1109/tpami.2009.36" target="10.1145/219717.219748">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.1145/219717.219748" target="10.1162/coli_a_00164">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="10.1145/219717.219748" target="oa:W135437175">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.1145/219717.219748" target="oa:W1510514866">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.1145/219717.219748" target="oa:W2127128140">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.1145/219717.219748" target="10.3115/v1/d14-1162">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.1145/219717.219748" target="oa:W2251322122">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="10.1145/219717.219748" target="10.18653/v1/p16-1085">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.1145/219717.219748" target="10.3115/1075812.1075866">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.1145/219717.219748" target="10.18653/v1/d17-1120">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="10.1145/219717.219748" target="10.18653/v1/e17-1010">
+      <data key="d4">30</data>
+    </edge>
+    <edge source="10.1145/219717.219748" target="10.18653/v1/p18-1230">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.1145/219717.219748" target="10.18653/v1/n19-1423">
+      <data key="d4">22</data>
+    </edge>
+    <edge source="10.1145/219717.219748" target="10.18653/v1/d19-1355">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.1162/coli_a_00164" target="oa:W135437175">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.1162/coli_a_00164" target="10.18653/v1/p16-1085">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.1162/coli_a_00164" target="oa:W2127128140">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.1162/coli_a_00164" target="oa:W2251322122">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="10.1162/coli_a_00164" target="10.18653/v1/e17-1010">
+      <data key="d4">32</data>
+    </edge>
+    <edge source="10.1162/coli_a_00164" target="10.18653/v1/d17-1120">
+      <data key="d4">22</data>
+    </edge>
+    <edge source="oa:W135437175" target="10.18653/v1/e17-1010">
+      <data key="d4">28</data>
+    </edge>
+    <edge source="oa:W135437175" target="10.18653/v1/d17-1120">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="oa:W135437175" target="10.18653/v1/p18-1230">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="oa:W2127128140" target="oa:W2251322122">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="oa:W2127128140" target="10.18653/v1/e17-1010">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.3115/v1/d14-1162" target="10.48550/arxiv.1310.4546">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.3115/v1/d14-1162" target="10.18653/v1/p16-1085">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.3115/v1/d14-1162" target="10.18653/v1/n18-1202">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.3115/v1/d14-1162" target="10.18653/v1/e17-1010">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="oa:W2251322122" target="10.18653/v1/p16-1085">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="oa:W2251322122" target="10.48550/arxiv.1606.03568">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="oa:W2251322122" target="10.18653/v1/e17-1010">
+      <data key="d4">25</data>
+    </edge>
+    <edge source="oa:W2251322122" target="10.18653/v1/d17-1120">
+      <data key="d4">22</data>
+    </edge>
+    <edge source="oa:W2251322122" target="10.18653/v1/p18-1230">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="oa:W2251322122" target="10.18653/v1/d19-1355">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.18653/v1/p16-1085" target="10.18653/v1/k16-1006">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.18653/v1/p16-1085" target="10.18653/v1/e17-1010">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="10.18653/v1/p16-1085" target="10.18653/v1/d17-1120">
+      <data key="d4">26</data>
+    </edge>
+    <edge source="10.18653/v1/p16-1085" target="10.18653/v1/p18-1230">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.3115/1075812.1075866" target="10.18653/v1/e17-1010">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.48550/arxiv.1606.03568" target="10.18653/v1/d17-1120">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.18653/v1/k16-1006" target="10.18653/v1/e17-1010">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.18653/v1/k16-1006" target="10.18653/v1/d17-1120">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.18653/v1/e17-1010" target="10.18653/v1/d17-1120">
+      <data key="d4">33</data>
+    </edge>
+    <edge source="10.18653/v1/e17-1010" target="10.18653/v1/n18-1202">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.18653/v1/e17-1010" target="10.18653/v1/p18-1230">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="10.18653/v1/e17-1010" target="10.1609/aaai.v32i1.12027">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.18653/v1/e17-1010" target="10.18653/v1/n19-1423">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="10.18653/v1/e17-1010" target="10.18653/v1/d19-1355">
+      <data key="d4">28</data>
+    </edge>
+    <edge source="10.18653/v1/e17-1010" target="10.18653/v1/p19-1568">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.18653/v1/e17-1010" target="10.18653/v1/p19-1569">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.18653/v1/e17-1010" target="10.18653/v1/d19-1533">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="10.18653/v1/e17-1010" target="10.1609/aaai.v34i05.6402">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="10.18653/v1/e17-1010" target="10.18653/v1/2020.acl-main.255">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.18653/v1/e17-1010" target="10.18653/v1/2020.acl-main.95">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.18653/v1/d17-1120" target="10.18653/v1/p18-1230">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="10.18653/v1/d17-1120" target="10.18653/v1/n19-1423">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.18653/v1/d17-1120" target="10.18653/v1/d19-1355">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="10.18653/v1/n18-1202" target="10.18653/v1/n19-1423">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="10.18653/v1/p18-1230" target="10.18653/v1/d18-1170">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.18653/v1/p18-1230" target="10.18653/v1/d19-1355">
+      <data key="d4">22</data>
+    </edge>
+    <edge source="10.18653/v1/p18-1230" target="10.18653/v1/2020.acl-main.255">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.18653/v1/p18-1230" target="10.18653/v1/2020.acl-main.95">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.18653/v1/n19-1423" target="10.48550/arxiv.1907.11692">
+      <data key="d4">25</data>
+    </edge>
+    <edge source="10.18653/v1/n19-1423" target="10.18653/v1/d19-1355">
+      <data key="d4">33</data>
+    </edge>
+    <edge source="10.18653/v1/n19-1423" target="10.18653/v1/d19-1533">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.18653/v1/n19-1423" target="10.18653/v1/p19-1569">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.18653/v1/n19-1423" target="10.18653/v1/2020.acl-main.255">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.18653/v1/n19-1423" target="10.18653/v1/2020.acl-main.95">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="10.48550/arxiv.1907.11692" target="10.18653/v1/d19-1355">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="10.18653/v1/d19-1355" target="10.18653/v1/2019.gwc-1.14">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.18653/v1/d19-1355" target="10.18653/v1/p19-1569">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="10.18653/v1/d19-1355" target="10.18653/v1/p19-1568">
+      <data key="d4">22</data>
+    </edge>
+    <edge source="10.18653/v1/d19-1355" target="10.18653/v1/d19-1533">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="10.18653/v1/d19-1355" target="10.18653/v1/2020.acl-main.255">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="10.18653/v1/d19-1355" target="10.18653/v1/2020.acl-main.95">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="10.18653/v1/p19-1568" target="10.18653/v1/2020.acl-main.255">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.18653/v1/p19-1568" target="10.18653/v1/2020.acl-main.95">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="10.18653/v1/2020.acl-main.255" target="10.18653/v1/2020.acl-main.95">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="10.18653/v1/2020.acl-main.95" target="10.24963/ijcai.2021/593">
+      <data key="d4">15</data>
+    </edge>
+  </graph>
+</graphml>

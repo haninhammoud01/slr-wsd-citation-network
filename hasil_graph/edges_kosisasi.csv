@@ -1,0 +1,228 @@
+﻿ref_A,judul_A,ref_B,judul_B,dikutip_bersama_oleh_n_jurnal
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,54
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,44
+10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",39
+10.1145/219717.219748,WordNet: a lexical database for English,10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,39
+10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,38
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.1145/219717.219748,WordNet: a lexical database for English,38
+10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,36
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,36
+10.1007/3-540-45715-1_11,An Adapted Lesk Algorithm for Word Sense Disambiguation Using WordNet,10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,35
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,35
+10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,oa:W135437175,The English all-words task,34
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",34
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,33
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,33
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,33
+10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,33
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,32
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,32
+10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",oa:W135437175,The English all-words task,32
+10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,32
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,32
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,31
+10.1145/1459352.1459355,Word sense disambiguation: A survey,oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,31
+10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,31
+oa:W135437175,The English all-words task,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,31
+10.1007/3-540-45715-1_11,An Adapted Lesk Algorithm for Word Sense Disambiguation Using WordNet,10.1145/1459352.1459355,Word sense disambiguation: A survey,30
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",10.1145/1459352.1459355,Word sense disambiguation: A survey,30
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,30
+10.3115/v1/d14-1162,Glove: Global Vectors for Word Representation,10.48550/arxiv.1301.3781,Efficient Estimation of Word Representations in Vector Space,30
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,30
+10.1145/219717.219748,WordNet: a lexical database for English,10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,30
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",29
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,oa:W135437175,The English all-words task,28
+10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,28
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,27
+10.1145/1459352.1459355,Word sense disambiguation: A survey,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,27
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,27
+10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,27
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,27
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,27
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,27
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,27
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,26
+10.1145/1459352.1459355,Word sense disambiguation: A survey,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,26
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,26
+10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,26
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,oa:W2127128140,Extended gloss overlaps as a measure of semantic relatedness,26
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,26
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,26
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,26
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,26
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,25
+10.3115/1075671.1075742,A semantic concordance,10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",25
+10.1145/219717.219748,WordNet: a lexical database for English,10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,25
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,25
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,25
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,25
+10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,10.48550/arxiv.1907.11692,RoBERTa: A Robustly Optimized BERT Pretraining Approach,25
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,24
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.48550/arxiv.1301.3781,Efficient Estimation of Word Representations in Vector Space,24
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,24
+10.1145/219717.219748,WordNet: a lexical database for English,10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,24
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,24
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,24
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,24
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,24
+10.1145/219717.219748,WordNet: a lexical database for English,10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,24
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,24
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,24
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,24
+10.18653/v1/2020.acl-main.95,Moving Down the Long Tail of Word Sense Disambiguation with Gloss Informed Bi-encoders,10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,24
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",23
+10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,10.3115/1075671.1075742,A semantic concordance,23
+10.3115/1075671.1075742,A semantic concordance,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,23
+10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,23
+oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,23
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",23
+10.1145/219717.219748,WordNet: a lexical database for English,oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,23
+10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,23
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,23
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.3115/1075671.1075742,A semantic concordance,23
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,23
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.18653/v1/n18-1202,Deep Contextualized Word Representations,23
+10.18653/v1/n18-1202,Deep Contextualized Word Representations,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,23
+10.1145/1459352.1459355,Word sense disambiguation: A survey,oa:W135437175,The English all-words task,22
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,oa:W135437175,The English all-words task,22
+10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,22
+10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,22
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,22
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,22
+10.1145/219717.219748,WordNet: a lexical database for English,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,22
+10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,10.48550/arxiv.1301.3781,Efficient Estimation of Word Representations in Vector Space,22
+10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,22
+10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,10.18653/v1/p19-1568,Zero-shot Word Sense Disambiguation using Sense Definition Embeddings,22
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.3115/1075671.1075742,A semantic concordance,21
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",21
+10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,10.3115/1609067.1609070,Personalizing PageRank for word sense disambiguation,21
+10.1145/1459352.1459355,Word sense disambiguation: A survey,oa:W2127128140,Extended gloss overlaps as a measure of semantic relatedness,21
+10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,21
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,21
+10.1145/219717.219748,WordNet: a lexical database for English,10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",21
+10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",21
+oa:W135437175,The English all-words task,oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,21
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,21
+oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,21
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",21
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,21
+10.18653/v1/2020.acl-main.255,Breaking Through the 80% Glass Ceiling: Raising the State of the Art in Word Sense Disambiguation by Incorporating Knowledge Graph Information,10.18653/v1/2020.acl-main.95,Moving Down the Long Tail of Word Sense Disambiguation with Gloss Informed Bi-encoders,21
+10.18653/v1/2020.acl-main.255,Breaking Through the 80% Glass Ceiling: Raising the State of the Art in Word Sense Disambiguation by Incorporating Knowledge Graph Information,10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,21
+10.18653/v1/2020.acl-main.95,Moving Down the Long Tail of Word Sense Disambiguation with Gloss Informed Bi-encoders,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,21
+10.1145/219717.219748,WordNet: a lexical database for English,oa:W135437175,The English all-words task,20
+10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,oa:W135437175,The English all-words task,20
+10.1007/3-540-45715-1_11,An Adapted Lesk Algorithm for Word Sense Disambiguation Using WordNet,10.1145/219717.219748,WordNet: a lexical database for English,20
+10.1145/219717.219748,WordNet: a lexical database for English,10.3115/v1/d14-1162,Glove: Global Vectors for Word Representation,20
+10.1145/219717.219748,WordNet: a lexical database for English,10.48550/arxiv.1301.3781,Efficient Estimation of Word Representations in Vector Space,20
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,20
+10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,20
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",oa:W135437175,The English all-words task,20
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,20
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,oa:W135437175,The English all-words task,20
+10.1145/219717.219748,WordNet: a lexical database for English,10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,20
+10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,20
+oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,20
+10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,20
+10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,20
+10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,10.18653/v1/d19-1533,Improved Word Sense Disambiguation Using Pre-Trained Contextualized Word Representations,20
+10.18653/v1/2020.acl-main.255,Breaking Through the 80% Glass Ceiling: Raising the State of the Art in Word Sense Disambiguation by Incorporating Knowledge Graph Information,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,20
+10.18653/v1/2020.acl-main.95,Moving Down the Long Tail of Word Sense Disambiguation with Gloss Informed Bi-encoders,10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,20
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.3115/1609067.1609070,Personalizing PageRank for word sense disambiguation,19
+10.1145/219717.219748,WordNet: a lexical database for English,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,19
+10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,19
+10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,19
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,oa:W135437175,The English all-words task,19
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,19
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,19
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,19
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,19
+10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,19
+10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",19
+10.18653/v1/d19-1533,Improved Word Sense Disambiguation Using Pre-Trained Contextualized Word Representations,10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,19
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,18
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.3115/1609067.1609070,Personalizing PageRank for word sense disambiguation,18
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.7551/mitpress/7287.001.0001,WordNet: An Electronic Lexical Database,18
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",10.1145/219717.219748,WordNet: a lexical database for English,18
+10.1145/219717.219748,WordNet: a lexical database for English,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,18
+10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,oa:W2127128140,Extended gloss overlaps as a measure of semantic relatedness,18
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.3115/v1/d14-1162,Glove: Global Vectors for Word Representation,18
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,18
+10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",18
+10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,18
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,18
+10.1145/219717.219748,WordNet: a lexical database for English,10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,18
+10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,10.18653/v1/p19-1569,Language Modelling Makes Sense: Propagating Representations through WordNet for Full-Coverage Word Sense Disambiguation,18
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,18
+10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",18
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.18653/v1/p19-1569,Language Modelling Makes Sense: Propagating Representations through WordNet for Full-Coverage Word Sense Disambiguation,18
+10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,10.18653/v1/s15-2049,SemEval-2015 Task 13: Multilingual All-Words Sense Disambiguation and Entity Linking,18
+10.18653/v1/2020.acl-main.255,Breaking Through the 80% Glass Ceiling: Raising the State of the Art in Word Sense Disambiguation by Incorporating Knowledge Graph Information,10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,18
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,10.3115/1609067.1609070,Personalizing PageRank for word sense disambiguation,17
+oa:W2127128140,Extended gloss overlaps as a measure of semantic relatedness,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,17
+10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,17
+10.3115/1075671.1075742,A semantic concordance,oa:W135437175,The English all-words task,17
+10.18653/v1/k16-1006,context2vec: Learning Generic Context Embedding with Bidirectional LSTM,oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,17
+10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,10.3115/1621474.1621490,"SemEval-2007 task 17: English lexical sample, SRL and all words",17
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,10.18653/v1/k16-1006,context2vec: Learning Generic Context Embedding with Bidirectional LSTM,17
+10.18653/v1/d17-1120,Neural Sequence Learning Models for Word Sense Disambiguation,10.48550/arxiv.1606.03568,Word Sense Disambiguation using a Bidirectional LSTM,17
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.3115/1609067.1609070,Personalizing PageRank for word sense disambiguation,17
+10.18653/v1/n18-1202,Deep Contextualized Word Representations,10.48550/arxiv.1301.3781,Efficient Estimation of Word Representations in Vector Space,17
+10.1145/219717.219748,WordNet: a lexical database for English,10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,17
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,17
+10.18653/v1/d18-1170,Leveraging Gloss Knowledge in Neural Word Sense Disambiguation by Hierarchical Co-Attention,10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,17
+10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,17
+10.1609/aaai.v32i1.12027,Knowledge-based Word Sense Disambiguation using Topic Models,10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,17
+10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,10.48550/arxiv.1907.11692,RoBERTa: A Robustly Optimized BERT Pretraining Approach,17
+10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,10.3115/1075671.1075742,A semantic concordance,17
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.1609/aaai.v34i05.6402,SensEmBERT: Context-Enhanced Sense Embeddings for Multilingual Word Sense Disambiguation,17
+10.1109/icsc.2007.87,Unsupervised Graph-basedWord Sense Disambiguation Using Measures of Word Semantic Similarity,10.1145/1459352.1459355,Word sense disambiguation: A survey,16
+10.1145/219717.219748,WordNet: a lexical database for English,oa:W2127128140,Extended gloss overlaps as a measure of semantic relatedness,16
+10.3115/v1/d14-1162,Glove: Global Vectors for Word Representation,10.48550/arxiv.1310.4546,Distributed Representations of Words and Phrases and their Compositionality,16
+10.1145/219717.219748,WordNet: a lexical database for English,10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,16
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.3115/1075671.1075742,A semantic concordance,16
+10.1145/219717.219748,WordNet: a lexical database for English,10.3115/1075812.1075866,Using a semantic concordance for sense identification,16
+10.1162/coli_a_00164,Random Walks for Knowledge-Based Word Sense Disambiguation,10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,16
+10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,16
+10.3115/1075812.1075866,Using a semantic concordance for sense identification,oa:W2101293500,It Makes Sense: A Wide-Coverage Word Sense Disambiguation System for Free Text,16
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.48550/arxiv.1301.3781,Efficient Estimation of Word Representations in Vector Space,16
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.3115/1075812.1075866,Using a semantic concordance for sense identification,16
+10.18653/v1/n18-1202,Deep Contextualized Word Representations,10.3115/v1/d14-1162,Glove: Global Vectors for Word Representation,16
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.3115/v1/d14-1162,Glove: Global Vectors for Word Representation,16
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.18653/v1/p19-1568,Zero-shot Word Sense Disambiguation using Sense Definition Embeddings,16
+10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,16
+10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,oa:W2251529656,SemEval-2013 Task 12: Multilingual Word Sense Disambiguation,16
+10.1609/aaai.v34i05.6402,SensEmBERT: Context-Enhanced Sense Embeddings for Multilingual Word Sense Disambiguation,10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,16
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.18653/v1/2020.acl-main.95,Moving Down the Long Tail of Word Sense Disambiguation with Gloss Informed Bi-encoders,16
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",10.3115/1075671.1075742,A semantic concordance,15
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",10.3115/1609067.1609070,Personalizing PageRank for word sense disambiguation,15
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,10.3115/1075671.1075742,A semantic concordance,15
+10.3115/v1/d14-1110,A Unified Model for Word Sense Representation and Disambiguation,10.48550/arxiv.1301.3781,Efficient Estimation of Word Representations in Vector Space,15
+10.1109/icsc.2007.87,Unsupervised Graph-basedWord Sense Disambiguation Using Measures of Word Semantic Similarity,10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,15
+10.1109/tpami.2009.36,An Experimental Study of Graph Connectivity for Unsupervised Word Sense Disambiguation,10.1145/219717.219748,WordNet: a lexical database for English,15
+10.1145/219717.219748,WordNet: a lexical database for English,oa:W1510514866,English Tasks: All-Words and Verb Lexical Sample,15
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.7551/mitpress/7287.001.0001,WordNet: An Electronic Lexical Database,15
+10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,10.48550/arxiv.1301.3781,Efficient Estimation of Word Representations in Vector Space,15
+10.1145/1459352.1459355,Word sense disambiguation: A survey,oa:W2148125485,Word Sense Disambiguation Improves Information Retrieval,15
+10.1016/j.artint.2012.07.001,"BabelNet: The automatic construction, evaluation and application of a wide-coverage multilingual semantic network",10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,15
+10.1145/318723.318728,Automatic sense disambiguation using machine readable dictionaries: how to tell a pine code from an ice cream cone,10.48550/arxiv.1301.3781,Efficient Estimation of Word Representations in Vector Space,15
+10.1162/tacl_a_00179,Entity Linking meets Word Sense Disambiguation: a Unified Approach,10.48550/arxiv.1606.03568,Word Sense Disambiguation using a Bidirectional LSTM,15
+10.18653/v1/k16-1006,context2vec: Learning Generic Context Embedding with Bidirectional LSTM,10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,15
+10.48550/arxiv.1606.03568,Word Sense Disambiguation using a Bidirectional LSTM,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,15
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.18653/v1/k16-1006,context2vec: Learning Generic Context Embedding with Bidirectional LSTM,15
+10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,10.3115/v1/d14-1162,Glove: Global Vectors for Word Representation,15
+10.1007/3-540-45715-1_11,An Adapted Lesk Algorithm for Word Sense Disambiguation Using WordNet,10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,15
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,oa:W2127128140,Extended gloss overlaps as a measure of semantic relatedness,15
+10.18653/v1/e17-1010,Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison,10.18653/v1/n18-1202,Deep Contextualized Word Representations,15
+10.18653/v1/p16-1085,Embeddings for Word Sense Disambiguation: An Evaluation Study,10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,15
+10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,oa:W2251322122,An Enhanced Lesk Word Sense Disambiguation Algorithm through a Distributional Semantic Model,15
+10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,oa:W135437175,The English all-words task,15
+10.18653/v1/2019.gwc-1.14,Sense Vocabulary Compression through the Semantic Knowledge of WordNet for Neural Word Sense Disambiguation,10.18653/v1/d19-1355,GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge,15
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.1609/aaai.v32i1.12027,Knowledge-based Word Sense Disambiguation using Topic Models,15
+10.18653/v1/d19-1533,Improved Word Sense Disambiguation Using Pre-Trained Contextualized Word Representations,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,15
+10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,10.18653/v1/p19-1569,Language Modelling Makes Sense: Propagating Representations through WordNet for Full-Coverage Word Sense Disambiguation,15
+10.1145/1459352.1459355,Word sense disambiguation: A survey,10.24963/ijcai.2021/593,Recent Trends in Word Sense Disambiguation: A Survey,15
+10.18653/v1/2020.acl-main.95,Moving Down the Long Tail of Word Sense Disambiguation with Gloss Informed Bi-encoders,10.24963/ijcai.2021/593,Recent Trends in Word Sense Disambiguation: A Survey,15
+10.18653/v1/2020.acl-main.255,Breaking Through the 80% Glass Ceiling: Raising the State of the Art in Word Sense Disambiguation by Incorporating Knowledge Graph Information,10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,15
+10.18653/v1/2020.acl-main.95,Moving Down the Long Tail of Word Sense Disambiguation with Gloss Informed Bi-encoders,10.18653/v1/p18-1230,Incorporating Glosses into Neural Word Sense Disambiguation,15
+10.18653/v1/2020.acl-main.255,Breaking Through the 80% Glass Ceiling: Raising the State of the Art in Word Sense Disambiguation by Incorporating Knowledge Graph Information,10.18653/v1/p19-1568,Zero-shot Word Sense Disambiguation using Sense Definition Embeddings,15
+10.18653/v1/2020.acl-main.95,Moving Down the Long Tail of Word Sense Disambiguation with Gloss Informed Bi-encoders,10.18653/v1/p19-1568,Zero-shot Word Sense Disambiguation using Sense Definition Embeddings,15
