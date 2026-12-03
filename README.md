@@ -8,7 +8,7 @@ Proyek ini adalah alur analisis bibliometrik untuk tinjauan pustaka sistematis t
 
 Repositori skripsi terkait: [indonesian-wsd-lesk](https://github.com/haninhammoud01/indonesian-wsd-lesk)
 
-**Demo:** `https://<nama-app>.streamlit.app`
+**Demo:** [https://slr-wsd-citation-network.streamlit.app/](https://slr-wsd-citation-network.streamlit.app/)
 
 ## Tampilan Dashboard
 
