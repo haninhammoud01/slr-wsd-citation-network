@@ -1,6 +1,18 @@
-﻿.venv/
+﻿@'
+.venv/
 __pycache__/
+*.pyc
+.env
+*.key
+.streamlit/secrets.toml
+
 hasil_slr/cache/
 hasil_referensi/cache/
+hasil_slr/scopus_mentah.csv
+hasil_slr/hasil_rayyan.ris
+hasil_slr/*_lengkap.csv
+*.ris
+
 pdf_*/
 *.pdf
+'@ | Set-Content -Encoding utf8 .gitignore
