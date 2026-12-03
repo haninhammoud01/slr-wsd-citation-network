@@ -1,0 +1,6 @@
+﻿services:
+  slr-wsd:
+    build: .
+    ports:
+      - "9001:8501"
+    restart: unless-stopped
