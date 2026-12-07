@@ -1,6 +1,0 @@
-Jurnal koleksi dengan referensi : 409
-Referensi unik                  : 6514
-Referensi dikutip >= 20 jurnal    : 55
-Graph sitasi   : 6752 node, 12405 edge
-Graph co-citation (bobot>=15): 46 node, 227 edge
-Graph coupling : 409 node, 30023 edge

@@ -59,7 +59,7 @@ docker compose up --build -d
 
 Open the application at:
 
-`http://localhost:9001`
+`http://localhost:9011`
 
 Check container status:
 
@@ -88,7 +88,7 @@ The application is containerized using Docker Compose.
 | Base Image | `python:3.11-slim` |
 | Application | Streamlit |
 | Internal Port | `8501` |
-| Host Port | `9001` |
+| Host Port | `9011` |
 | Restart Policy | `unless-stopped` |
 
 The host port can be changed in `docker-compose.yml` if required.
